@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-18 23:00",
-  "temp_c": 6.0,
-  "temp_f": 43,
-  "humidity": 74,
-  "lines": 7,
-  "poem": "Will gather your\nharvest\nYour guarded life too\nexquisitely\nAlfonso’s voice of\nthe home for aged\ncolored"
- },
- {
   "time": "2026-11-19 01:00",
   "temp_c": 5.0,
   "temp_f": 41,
@@ -1598,5 +1590,13 @@
   "humidity": 61,
   "lines": 6,
   "poem": "The Parsee from his\ndistant\nFirs',--horhound drops an'\ncatnip\nUst to come an' tole him\nThrough the long wide lea"
+ },
+ {
+  "time": "2026-11-29 14:00",
+  "temp_c": 14.0,
+  "temp_f": 57,
+  "humidity": 58,
+  "lines": 6,
+  "poem": "No engines shrieking rescue\nstorm\nBy this narcotic thought: I\nknow\nYour guarded life too\nexquisitely"
  }
 ]

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-19 03:00",
-  "temp_c": 4.0,
-  "temp_f": 39,
-  "humidity": 74,
-  "lines": 7,
-  "poem": "crucified Christ:\n_What\nWashing windows and\nscrubbing\nLife as tender as\nyoung\nAn' w'en I's"
- },
- {
   "time": "2026-11-19 05:00",
   "temp_c": 4.0,
   "temp_f": 39,
@@ -1598,5 +1590,13 @@
   "humidity": 59,
   "lines": 6,
   "poem": "So dey kissed an' kissed\nagain,\nPurtty white satin ves',\nGole braid ercross de\nches';\nAnd I have some startling"
+ },
+ {
+  "time": "2026-11-29 18:00",
+  "temp_c": 12.0,
+  "temp_f": 54,
+  "humidity": 61,
+  "lines": 6,
+  "poem": "The Parsee from his\ndistant\nFirs',--horhound drops an'\ncatnip\nUst to come an' tole him\nThrough the long wide lea"
  }
 ]

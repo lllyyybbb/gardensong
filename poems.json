@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-18 18:00",
-  "temp_c": 11.0,
-  "temp_f": 52,
-  "humidity": 63,
-  "lines": 6,
-  "poem": "Each rise of sun or star.\nThey have no offering but\nmy songs of the gods;\nUnloosen them and let his\nfeet\n'Mid the holy glow of"
- },
- {
   "time": "2026-11-18 19:00",
   "temp_c": 10.0,
   "temp_f": 50,
@@ -1598,5 +1590,13 @@
   "humidity": 69,
   "lines": 7,
   "poem": "And thought of\nviolets\nWhil' de moments am\na-flyin',\nSo him think, an'\nthink\nLed by the Mersey,"
+ },
+ {
+  "time": "2026-11-29 09:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 68,
+  "lines": 7,
+  "poem": "Deze eatin' folks may\ntell\nO, brothers mine,\ntake\nTelling us we all\ntread.\n'Long de lovah's"
  }
 ]

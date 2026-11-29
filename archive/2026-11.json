@@ -4518,5 +4518,13 @@
   "humidity": 66,
   "lines": 7,
   "poem": "In that hour of rest.\nNo more across the\nplain.\nLike the shy\nforget-me-not;\nCome tender sleep,\nand"
+ },
+ {
+  "time": "2026-11-29 08:00",
+  "temp_c": 5.0,
+  "temp_f": 41,
+  "humidity": 69,
+  "lines": 7,
+  "poem": "And thought of\nviolets\nWhil' de moments am\na-flyin',\nSo him think, an'\nthink\nLed by the Mersey,"
  }
 ]

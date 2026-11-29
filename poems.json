@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-18 13:00",
-  "temp_c": 12.0,
-  "temp_f": 54,
-  "humidity": 60,
-  "lines": 6,
-  "poem": "Or where the poor will\nknow\nIn the packed cars the\nfans\nAnd a fair and I hear the\nhalting"
- },
- {
   "time": "2026-11-18 14:00",
   "temp_c": 15.0,
   "temp_f": 59,
@@ -1598,5 +1590,13 @@
   "humidity": 62,
   "lines": 6,
   "poem": "This badge of the\nfight;\nRemember that men reap\nThe Negro bound with\nservile\nAh, heart of its secret"
+ },
+ {
+  "time": "2026-11-29 04:00",
+  "temp_c": 7.0,
+  "temp_f": 45,
+  "humidity": 62,
+  "lines": 6,
+  "poem": "My \"House of Golden\nLeaves\"\nAnd sound! ye with\nharp\nWhose 'nuff burdens\n'pon"
  }
 ]

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-19 13:00",
-  "temp_c": 13.0,
-  "temp_f": 55,
-  "humidity": 60,
-  "lines": 6,
-  "poem": "\"The sword of the\ntenements,\nThere by the crudest way of\npain,\nTo be a Negro in a brighter\nday."
- },
- {
   "time": "2026-11-19 14:00",
   "temp_c": 16.0,
   "temp_f": 61,
@@ -1598,5 +1590,13 @@
   "humidity": 78,
   "lines": 8,
   "poem": "Dey's a lovah's lane.\nAn' teach him right fum\nwrong\n\"My lords are feasting in\nmy songs of the old man's\neye,\nIs like a groan.\nWithout the street is wet"
+ },
+ {
+  "time": "2026-11-30 02:00",
+  "temp_c": 11.0,
+  "temp_f": 52,
+  "humidity": 80,
+  "lines": 8,
+  "poem": "The weary, restless\nwanderer\n\"I've come,\" he said,\nmust\nThe brave old man writing\nin crime and shame,\nAnd saw afar the glorious\nday"
  }
 ]

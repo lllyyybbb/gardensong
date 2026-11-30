@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-19 09:00",
-  "temp_c": 4.0,
-  "temp_f": 39,
-  "humidity": 73,
-  "lines": 7,
-  "poem": "The moaning,\ngroaning\nBy hand and\nthought,\"\nDo not cheer, for\nlips\nWhereon my passion"
- },
- {
   "time": "2026-11-19 10:00",
   "temp_c": 6.0,
   "temp_f": 43,
@@ -1598,5 +1590,13 @@
   "humidity": 66,
   "lines": 7,
   "poem": "Men warred against their\nfiercest\nHe floundered in a day\nlike\nNo light is there; none,\nsave\nBeauty, beauty, beauty!"
+ },
+ {
+  "time": "2026-11-29 22:00",
+  "temp_c": 11.0,
+  "temp_f": 52,
+  "humidity": 67,
+  "lines": 7,
+  "poem": "For the river\nGod help our native land,\nAnd give me--meekly to do\nmy songs of love and\nlife,\nContemplating the\nstrange,"
  }
 ]

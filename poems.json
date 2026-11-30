@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-19 21:00",
-  "temp_c": 9.0,
-  "temp_f": 48,
-  "humidity": 72,
-  "lines": 7,
-  "poem": "Of sullen stupor. Mark\nhim\nIt changed my sad and\ngloomy\nThat for which tens of\nthousands\nNo servile little fear"
- },
- {
   "time": "2026-11-19 22:00",
   "temp_c": 8.0,
   "temp_f": 46,
@@ -1598,5 +1590,13 @@
   "humidity": 84,
   "lines": 8,
   "poem": "Te, salutant,\" rose the\ncry\nWhen all that He had\nclasped\nSymbolic mother, we thy\nmyriad\nHe feel dee pu's' den he\nlook"
+ },
+ {
+  "time": "2026-11-30 11:00",
+  "temp_c": 13.0,
+  "temp_f": 55,
+  "humidity": 81,
+  "lines": 8,
+  "poem": "But he our comrade good and\ngrand,\nFlushed with the drape\nOf thy Saviour, Lord and\nGideon.\"\nI have no offering but my\nlife,\nWhile dem pickny belly"
  }
 ]

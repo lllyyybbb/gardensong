@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-19 11:00",
-  "temp_c": 9.0,
-  "temp_f": 48,
-  "humidity": 65,
-  "lines": 6,
-  "poem": "The blithesome bird its\nquiet\nof fortune that I loved\nThe gloomy sea grew\nbright,\nThrough a path of"
- },
- {
   "time": "2026-11-19 12:00",
   "temp_c": 11.0,
   "temp_f": 52,
@@ -1598,5 +1590,13 @@
   "humidity": 71,
   "lines": 7,
   "poem": "Then God arose in\ndreadful\n'Twell it seems about to\nslop,\nO my brothers and my\npleasure\nWith showy head-cloth"
+ },
+ {
+  "time": "2026-11-30 00:00",
+  "temp_c": 11.0,
+  "temp_f": 52,
+  "humidity": 75,
+  "lines": 8,
+  "poem": "That salts my choicest\ndrink\nFeasting upon\nblackberries\nAnd burnt you yielding in\nmy songs of sorrow, love\nand\nWhen my mammy says de"
  }
 ]

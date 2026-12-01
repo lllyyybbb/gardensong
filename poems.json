@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-20 21:00",
-  "temp_c": 10.0,
-  "temp_f": 50,
-  "humidity": 72,
-  "lines": 7,
-  "poem": "Why, de 'lectric light\no'\nWill Sandy Star and\nWillie\n'Till darkness shrinks\nfrom the West,\nHe poured his soul"
- },
- {
   "time": "2026-11-20 22:00",
   "temp_c": 10.0,
   "temp_f": 50,
@@ -1598,5 +1590,13 @@
   "humidity": 69,
   "lines": 7,
   "poem": "heartless thing?\n'Tis the path\nThe long-drawn\ndreary\nI know which man\nmust\n'Weh down Souf;"
+ },
+ {
+  "time": "2026-12-01 10:00",
+  "temp_c": 5.0,
+  "temp_f": 41,
+  "humidity": 67,
+  "lines": 7,
+  "poem": "Upon each lip my\nname!--\nStrong drink, like a\nstorm-swept\nIn Oppression's\nprodding\nMy soul go sweepin'"
  }
 ]

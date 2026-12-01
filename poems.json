@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-20 09:00",
-  "temp_c": 6.0,
-  "temp_f": 43,
-  "humidity": 72,
-  "lines": 7,
-  "poem": "For the bearded wheat\nand\nFor this my race that\nfed\nI must not watch you\nas\nThe cup allures and"
- },
- {
   "time": "2026-11-20 10:00",
   "temp_c": 8.0,
   "temp_f": 46,
@@ -1598,5 +1590,13 @@
   "humidity": 63,
   "lines": 6,
   "poem": "Our swaying forms and\nsteals\nHis itching flesh sees\nform\nThan to staunch a\nstream"
+ },
+ {
+  "time": "2026-11-30 21:00",
+  "temp_c": 8.0,
+  "temp_f": 46,
+  "humidity": 62,
+  "lines": 6,
+  "poem": "This badge of the\nfight;\nRemember that men reap\nThe Negro bound with\nservile\nAh, heart of its secret"
  }
 ]

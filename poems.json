@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-20 07:00",
-  "temp_c": 5.0,
-  "temp_f": 41,
-  "humidity": 75,
-  "lines": 8,
-  "poem": "God hid the secret\nchambers\nVain--as it is\ndeath.\nThey hounded him,\nthey\nDown in lovah's\nlane."
- },
- {
   "time": "2026-11-20 08:00",
   "temp_c": 5.0,
   "temp_f": 41,
@@ -1598,5 +1590,13 @@
   "humidity": 61,
   "lines": 6,
   "poem": "The pea-dove sings, and\neach\nThen began the dreadful\nthing\nGestured assignations,\nand"
+ },
+ {
+  "time": "2026-11-30 19:00",
+  "temp_c": 10.0,
+  "temp_f": 50,
+  "humidity": 62,
+  "lines": 6,
+  "poem": "To rest thy tired hands\nand\nI have tried to save;\nWho battled against our\nnation's\nThrough the long wide"
  }
 ]

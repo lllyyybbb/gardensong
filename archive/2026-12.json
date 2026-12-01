@@ -86,5 +86,13 @@
   "humidity": 67,
   "lines": 7,
   "poem": "Upon each lip my\nname!--\nStrong drink, like a\nstorm-swept\nIn Oppression's\nprodding\nMy soul go sweepin'"
+ },
+ {
+  "time": "2026-12-01 11:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 64,
+  "lines": 6,
+  "poem": "No ca' how dem boy\nmight\nHis people's gift of\nsong.\nThe strength go\nebbing"
  }
 ]

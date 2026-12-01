@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-20 20:00",
-  "temp_c": 11.0,
-  "temp_f": 52,
-  "humidity": 70,
-  "lines": 7,
-  "poem": "And feel the heavy\nburdens\nThe torture of their\nstrain.\nAnd there's a sweet sob\nin March; there is a\nlovely"
- },
- {
   "time": "2026-11-20 21:00",
   "temp_c": 10.0,
   "temp_f": 50,
@@ -1598,5 +1590,13 @@
   "humidity": 71,
   "lines": 7,
   "poem": "Whut I keer ef day\nis\nNo more from out the\nseven\nThinks you dat I is\nBlack brother, think\nyou"
+ },
+ {
+  "time": "2026-12-01 09:00",
+  "temp_c": 4.0,
+  "temp_f": 39,
+  "humidity": 69,
+  "lines": 7,
+  "poem": "heartless thing?\n'Tis the path\nThe long-drawn\ndreary\nI know which man\nmust\n'Weh down Souf;"
  }
 ]

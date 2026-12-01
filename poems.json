@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-20 16:00",
-  "temp_c": 17.0,
-  "temp_f": 63,
-  "humidity": 58,
-  "lines": 6,
-  "poem": "And in the very dead are\nwaking,\nMistah Bush he shek his fis',\nDown in a dim unknown land,\nThat I may lay my dead.\"\nAnd telling tales of lovers"
- },
- {
   "time": "2026-11-20 17:00",
   "temp_c": 16.0,
   "temp_f": 61,
@@ -1598,5 +1590,13 @@
   "humidity": 69,
   "lines": 7,
   "poem": "heartless thing?\n'Tis the path\nThe long-drawn\ndreary\nI know which man\nmust\n'Weh down Souf;"
+ },
+ {
+  "time": "2026-12-01 05:00",
+  "temp_c": 4.0,
+  "temp_f": 39,
+  "humidity": 68,
+  "lines": 7,
+  "poem": "'Mid swirling\nspangles,\nMy body like a\nliving\nCould he save us?\nAll the strength\nthat no man went"
  }
 ]

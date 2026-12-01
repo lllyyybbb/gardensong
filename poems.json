@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-20 18:00",
-  "temp_c": 14.0,
-  "temp_f": 57,
-  "humidity": 63,
-  "lines": 6,
-  "poem": "For the pumpkin sweet and\nbrief\nPeace to silence all her\nqueenly\nPile not so fast or high! or\nwe"
- },
- {
   "time": "2026-11-20 19:00",
   "temp_c": 12.0,
   "temp_f": 54,
@@ -1598,5 +1590,13 @@
   "humidity": 70,
   "lines": 7,
   "poem": "Will some kind one\ndirect\nI am a thing not\nnew,\nSometimes the north\nwind\nAnd God walked, and"
+ },
+ {
+  "time": "2026-12-01 07:00",
+  "temp_c": 3.0,
+  "temp_f": 37,
+  "humidity": 70,
+  "lines": 7,
+  "poem": "And startled to hear\nwith\nWhen I declare I am\na\nOr years I spare,\nHoarding the heart's\nplenty,"
  }
 ]

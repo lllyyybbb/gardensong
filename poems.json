@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-20 13:00",
-  "temp_c": 15.0,
-  "temp_f": 59,
-  "humidity": 58,
-  "lines": 6,
-  "poem": "\"Tim Thompson, a little on\nThe Black Heritage Library\nCollection\nBurn on! and on! It seems a\nbreath\nHer eyes said: I shall say--"
- },
- {
   "time": "2026-11-20 14:00",
   "temp_c": 17.0,
   "temp_f": 63,
@@ -1598,5 +1590,13 @@
   "humidity": 66,
   "lines": 7,
   "poem": "In that hour of rest.\nNo more across the\nplain.\nLike the shy\nforget-me-not;\nCome tender sleep,\nand"
+ },
+ {
+  "time": "2026-12-01 02:00",
+  "temp_c": 5.0,
+  "temp_f": 41,
+  "humidity": 67,
+  "lines": 7,
+  "poem": "Upon each lip my\nname!--\nStrong drink, like a\nstorm-swept\nIn Oppression's\nprodding\nMy soul go sweepin'"
  }
 ]

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-20 11:00",
-  "temp_c": 11.0,
-  "temp_f": 52,
-  "humidity": 63,
-  "lines": 6,
-  "poem": "Each rise of sun or star.\nThey have no offering but\nmy songs of the gods;\nUnloosen them and let his\nfeet\n'Mid the holy glow of"
- },
- {
   "time": "2026-11-20 12:00",
   "temp_c": 13.0,
   "temp_f": 55,
@@ -1598,5 +1590,13 @@
   "humidity": 62,
   "lines": 6,
   "poem": "My \"House of Golden\nLeaves\"\nAnd sound! ye with\nharp\nWhose 'nuff burdens\n'pon"
+ },
+ {
+  "time": "2026-12-01 00:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 63,
+  "lines": 6,
+  "poem": "For Christless men,\nwith\nThe musty pages of\nold\nAnd all her\ndiscords--"
  }
 ]

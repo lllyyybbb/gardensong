@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-21 07:00",
-  "temp_c": 6.0,
-  "temp_f": 43,
-  "humidity": 79,
-  "lines": 8,
-  "poem": "Will welcome me....\nAnd the light of God\naround\nShe \"kep' lookin'\novah\nThe benediction fell;\nAnd the old\ndraft-horse"
- },
- {
   "time": "2026-11-21 09:00",
   "temp_c": 8.0,
   "temp_f": 46,
@@ -1598,5 +1590,13 @@
   "humidity": 59,
   "lines": 6,
   "poem": "And rocks and stones,\nif\nFor God's great cause\nto dance for us,\" the\nrough\nSprung up and found in"
+ },
+ {
+  "time": "2026-12-01 17:00",
+  "temp_c": 9.0,
+  "temp_f": 48,
+  "humidity": 61,
+  "lines": 6,
+  "poem": "Of justice in His hands\nCame the words that\nbrought\nOther children huddled\n'round\nWhile laughter lies"
  }
 ]

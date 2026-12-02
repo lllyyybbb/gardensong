@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-21 20:00",
-  "temp_c": 13.0,
-  "temp_f": 55,
-  "humidity": 72,
-  "lines": 7,
-  "poem": "Is precious in His hands,\nAre ballot-box and public\nschool.\nShall be precious in my\nhumbled\nMy brows men laureled and\nmy songs of sorrow, pain"
- },
- {
   "time": "2026-11-21 22:00",
   "temp_c": 12.0,
   "temp_f": 54,
@@ -1598,5 +1590,13 @@
   "humidity": 77,
   "lines": 8,
   "poem": "Swells from a\nconscious\nMockin'-bird was\nsingin'\nRome had gathered\nbeasts\nI shall return to\nearth's"
+ },
+ {
+  "time": "2026-12-02 09:00",
+  "temp_c": 2.0,
+  "temp_f": 36,
+  "humidity": 76,
+  "lines": 8,
+  "poem": "Moves round the life\nof Peace hovering\nover\nFloat like fragrance\nthrough\nVictor in that hour\nwith\nHe wouldn't his Lord"
  }
 ]

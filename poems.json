@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-21 18:00",
-  "temp_c": 14.0,
-  "temp_f": 57,
-  "humidity": 71,
-  "lines": 7,
-  "poem": "Refute our wilding\nminstrelsy.\nSave me, Jesus, keep me.\nOh, the judge, he wore a\nmask\nSingin' in de track\nWhere the widow weeps in"
- },
- {
   "time": "2026-11-21 19:00",
   "temp_c": 13.0,
   "temp_f": 55,
@@ -1598,5 +1590,13 @@
   "humidity": 76,
   "lines": 8,
   "poem": "The feet that\ntravelled\nI turned, and saw\nbehind\nOf the pimento’s\nflowering\nHow, in your frame;\nMy soul of things"
+ },
+ {
+  "time": "2026-12-02 05:00",
+  "temp_c": 2.0,
+  "temp_f": 36,
+  "humidity": 76,
+  "lines": 8,
+  "poem": "Moves round the life\nof Peace hovering\nover\nFloat like fragrance\nthrough\nVictor in that hour\nwith\nHe wouldn't his Lord"
  }
 ]

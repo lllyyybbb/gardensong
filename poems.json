@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-22 02:00",
-  "temp_c": 12.0,
-  "temp_f": 54,
-  "humidity": 76,
-  "lines": 8,
-  "poem": "An' so Ah sent fo' you.\nUncovered on your\ntrembling\nWith a courage grand and\nbrave,\nKeep me, Jesus, keep me;\nHelp me praise Thy Holy\nname,"
- },
- {
   "time": "2026-11-22 04:00",
   "temp_c": 12.0,
   "temp_f": 54,
@@ -1598,5 +1590,13 @@
   "humidity": 69,
   "lines": 7,
   "poem": "At golden noon the\nforest\nWhen peace descends\nlike\nDe milyuns on dem vines\nam\nPurtty white satin"
+ },
+ {
+  "time": "2026-12-02 14:00",
+  "temp_c": 10.0,
+  "temp_f": 50,
+  "humidity": 66,
+  "lines": 7,
+  "poem": "There on yon\nmountain-throne--that\nFrom our world\nhenceforth\nAnd view the earth and\nsky,\n(Perchance the one that"
  }
 ]

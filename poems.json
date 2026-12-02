@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-21 23:00",
-  "temp_c": 12.0,
-  "temp_f": 54,
-  "humidity": 73,
-  "lines": 7,
-  "poem": "All pure, but heavy, and\nof Peace is hovering over\nNo rubies can compare.\n\"Adorn'd and crown'd I'd\nhave\nFor this my race\nWhich wind with hill"
- },
- {
   "time": "2026-11-22 00:00",
   "temp_c": 12.0,
   "temp_f": 54,
@@ -1598,5 +1590,13 @@
   "humidity": 74,
   "lines": 7,
   "poem": "crucified Christ:\n_What\nWashing windows and\nscrubbing\nLife as tender as\nyoung\nAn' w'en I's"
+ },
+ {
+  "time": "2026-12-02 11:00",
+  "temp_c": 5.0,
+  "temp_f": 41,
+  "humidity": 73,
+  "lines": 7,
+  "poem": "In blossomy haunts\nof Peace hovering\nover\nBut he awoke one\nmorn\nAnd my feet stumble,\nlo!"
  }
 ]

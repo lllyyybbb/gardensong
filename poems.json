@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-21 12:00",
-  "temp_c": 13.0,
-  "temp_f": 55,
-  "humidity": 66,
-  "lines": 7,
-  "poem": "Won't I lub you to de poor\nsad\nBut I cannot bring back to\nmind\nBefore the sun was on His\nleft;\nThat Vashti doth not heed"
- },
- {
   "time": "2026-11-21 13:00",
   "temp_c": 15.0,
   "temp_f": 59,
@@ -1598,5 +1590,13 @@
   "humidity": 70,
   "lines": 7,
   "poem": "For the sun\nThe heart of a doubt,\nAnd sound! ye with\nharp\nAnd sun my limbs, and\nclose\nTill her footsteps"
+ },
+ {
+  "time": "2026-12-01 22:00",
+  "temp_c": 5.0,
+  "temp_f": 41,
+  "humidity": 70,
+  "lines": 7,
+  "poem": "\"My health is good\nis\nIts a mos'\npursistin'\nA dark-browed boy\nhad\nThough the hands"
  }
 ]

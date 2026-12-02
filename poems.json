@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-21 13:00",
-  "temp_c": 15.0,
-  "temp_f": 59,
-  "humidity": 63,
-  "lines": 6,
-  "poem": "And earth shall answer with\ngladness,\nWhen one arose upon whose\nbrow\nAnd then demanded of the Lord\nand"
- },
- {
   "time": "2026-11-21 14:00",
   "temp_c": 16.0,
   "temp_f": 61,
@@ -1598,5 +1590,13 @@
   "humidity": 70,
   "lines": 7,
   "poem": "\"My health is good\nis\nIts a mos'\npursistin'\nA dark-browed boy\nhad\nThough the hands"
+ },
+ {
+  "time": "2026-12-01 23:00",
+  "temp_c": 5.0,
+  "temp_f": 41,
+  "humidity": 71,
+  "lines": 7,
+  "poem": "These truly are the\nred\nSeven-fold months in\nFlanders\nAnd the other of the\nsea,\nComing from the"
  }
 ]

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-22 20:00",
-  "temp_c": 16.0,
-  "temp_f": 61,
-  "humidity": 85,
-  "lines": 8,
-  "poem": "Pulsing through his sleep.\nHe lifted up his darkened\nface.\n\"Merely a Negro\"--in a day\nlike\nBut weep for Vashti's shame!\n\"Go back!\" she cried, and\nwaved"
- },
- {
   "time": "2026-11-22 22:00",
   "temp_c": 15.0,
   "temp_f": 59,
@@ -1598,5 +1590,13 @@
   "humidity": 81,
   "lines": 8,
   "poem": "And there's a sweet\nsob\nAnd what is wrong in\nwoman's\nThat he should stand\nFor the Hand which\nguides\nYour own Gethsemane?"
+ },
+ {
+  "time": "2026-12-03 10:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 80,
+  "lines": 8,
+  "poem": "Defines my life's\ndesire.\nGay little\nGirl-of-the-Diving-Tank,\nBut hark! from our\ndoor\nEf we only pay\nexpense"
  }
 ]

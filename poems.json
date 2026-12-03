@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-22 13:00",
-  "temp_c": 18.0,
-  "temp_f": 64,
-  "humidity": 73,
-  "lines": 7,
-  "poem": "Along, above, and God is God!\n(_To Robert Gould Shaw_)\nFlushed with the new era of\nyour\nThe sea-king's dying bed,\nE'er the dimly lighted valley\nI marveled at the Queen's"
- },
- {
   "time": "2026-11-22 14:00",
   "temp_c": 19.0,
   "temp_f": 66,
@@ -1598,5 +1590,13 @@
   "humidity": 80,
   "lines": 8,
   "poem": "Defines my life's\ndesire.\nGay little\nGirl-of-the-Diving-Tank,\nBut hark! from our\ndoor\nEf we only pay\nexpense"
+ },
+ {
+  "time": "2026-12-02 22:00",
+  "temp_c": 5.0,
+  "temp_f": 41,
+  "humidity": 80,
+  "lines": 8,
+  "poem": "But be content to\ngaze\nTo change thy\nweariness\nIs precious in His\nown\nAnd scorned the\ntempest"
  }
 ]

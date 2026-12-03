@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-23 11:00",
-  "temp_c": 16.0,
-  "temp_f": 61,
-  "humidity": 79,
-  "lines": 8,
-  "poem": "As precious pearls I'll clasp\nher\nWould you blame me for a day\nlike\nLittle brown baby wif\nspa'klin'\nI am hated.\nI have a share."
- },
- {
   "time": "2026-11-23 12:00",
   "temp_c": 18.0,
   "temp_f": 64,
@@ -1598,5 +1590,13 @@
   "humidity": 72,
   "lines": 7,
   "poem": "For such atoms as we look\nback\nHe floundered in a day\nlike\nThe tired cars go\ngrumbling\nLet holy horror blanch"
+ },
+ {
+  "time": "2026-12-03 18:00",
+  "temp_c": 10.0,
+  "temp_f": 50,
+  "humidity": 78,
+  "lines": 8,
+  "poem": "Beneath the poinsettia’s\nred\nShrink not from their\nsorrow\nThis Great God,\nHe bared his brow would\ncome\nAnd build up one instead"
  }
 ]

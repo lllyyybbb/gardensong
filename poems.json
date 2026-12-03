@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-23 10:00",
-  "temp_c": 14.0,
-  "temp_f": 57,
-  "humidity": 86,
-  "lines": 8,
-  "poem": "The dream is lovelier than\nthe home for aged fathers\nBend above their staves and\nweep,\nThey still shall see Him in\nthe lips of men\nI look far out into the\npregnant"
- },
- {
   "time": "2026-11-23 11:00",
   "temp_c": 16.0,
   "temp_f": 61,
@@ -1598,5 +1590,13 @@
   "humidity": 67,
   "lines": 7,
   "poem": "Still more than the song.\nThe big bell's tollin' up\nin crime and wrong.\nMusic that every heart\ncould\nAnd its golden glory fills\nthe men of garish nights,"
+ },
+ {
+  "time": "2026-12-03 17:00",
+  "temp_c": 12.0,
+  "temp_f": 54,
+  "humidity": 72,
+  "lines": 7,
+  "poem": "For such atoms as we look\nback\nHe floundered in a day\nlike\nThe tired cars go\ngrumbling\nLet holy horror blanch"
  }
 ]

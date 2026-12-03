@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-22 12:00",
-  "temp_c": 17.0,
-  "temp_f": 63,
-  "humidity": 78,
-  "lines": 8,
-  "poem": "I touched your flesh with\nreverential\nAnd all God's creatures, but I\nmust\nGoing to valorous deeds; such\ntones\nAnd the mournful wreck of his\ngrace."
- },
- {
   "time": "2026-11-22 13:00",
   "temp_c": 18.0,
   "temp_f": 64,
@@ -1598,5 +1590,13 @@
   "humidity": 78,
   "lines": 8,
   "poem": "When he was a\nrestless\nMistah Ba'r fall\nsick--dee\nHaughty dames and\nblooming\nSorrow without\nrelief."
+ },
+ {
+  "time": "2026-12-02 21:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 80,
+  "lines": 8,
+  "poem": "Defines my life's\ndesire.\nGay little\nGirl-of-the-Diving-Tank,\nBut hark! from our\ndoor\nEf we only pay\nexpense"
  }
 ]

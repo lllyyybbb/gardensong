@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-22 10:00",
-  "temp_c": 15.0,
-  "temp_f": 59,
-  "humidity": 86,
-  "lines": 8,
-  "poem": "\"On this carnage place your\nban;\"\nDes a little lighter heart.\nDo you see me all expectant\nLying loosely in my mind,\nWild May of whom even other\ngirls\nMah 'ittle Touzle Head."
- },
- {
   "time": "2026-11-22 11:00",
   "temp_c": 16.0,
   "temp_f": 61,
@@ -1598,5 +1590,13 @@
   "humidity": 73,
   "lines": 7,
   "poem": "The pea-dove sings, and\neach\nAn' now de man he sho'\nam\nCruelly they fiercely\nshowered\nIt could not win in"
+ },
+ {
+  "time": "2026-12-02 19:00",
+  "temp_c": 7.0,
+  "temp_f": 45,
+  "humidity": 76,
+  "lines": 8,
+  "poem": "And Phillips now are\ncold\nIf we must meet the\ncommon\nRemember, remember\nThe poles and spires\nand\nAnd I am a-cryin',"
  }
 ]

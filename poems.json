@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-23 22:00",
-  "temp_c": 14.0,
-  "temp_f": 57,
-  "humidity": 63,
-  "lines": 6,
-  "poem": "For the pumpkin sweet and\nbrief\nPeace to silence all her\nqueenly\nPile not so fast or high! or\nwe"
- },
- {
   "time": "2026-11-23 23:00",
   "temp_c": 13.0,
   "temp_f": 55,
@@ -1598,5 +1590,13 @@
   "humidity": 86,
   "lines": 8,
   "poem": "Wrecked their homes\nand\nWhen my mammy says de\nblessin'\nA jungle there, a\nmangled\nDis Ol' Doc' Hyar,\nWhar lib up dar"
+ },
+ {
+  "time": "2026-12-04 10:00",
+  "temp_c": 8.0,
+  "temp_f": 46,
+  "humidity": 85,
+  "lines": 8,
+  "poem": "I covet no lands,\nThe wrongs of ages\nCrowded in one sad hour\nThat for your\nlisteners'\nSum souse or pork or\nchidlins,\nThy cycle holds"
  }
 ]

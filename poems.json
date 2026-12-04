@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-23 20:00",
-  "temp_c": 15.0,
-  "temp_f": 59,
-  "humidity": 64,
-  "lines": 6,
-  "poem": "\"I bled to free all men,\" you\nsay\nHis throne of spotless light,\nThat blossoms out of my skin,\nForgetting that I am not\nfiend"
- },
- {
   "time": "2026-11-23 21:00",
   "temp_c": 14.0,
   "temp_f": 57,
@@ -1598,5 +1590,13 @@
   "humidity": 86,
   "lines": 8,
   "poem": "Wrecked their homes\nand\nWhen my mammy says de\nblessin'\nA jungle there, a\nmangled\nDis Ol' Doc' Hyar,\nWhar lib up dar"
+ },
+ {
+  "time": "2026-12-04 08:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 88,
+  "lines": 8,
+  "poem": "Oh how little seems\nthe men who cast\naside\nAnd cruel face so\nwhite\nThy blood of oldest\nstrain.\nNeeds music, pure and"
  }
 ]

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-23 16:00",
-  "temp_c": 19.0,
-  "temp_f": 66,
-  "humidity": 61,
-  "lines": 6,
-  "poem": "To ease the burdens of men,\n\"As ye would that others do to\nyou\nAs Samson in the holy hosts of\nheaven,\nIf he failed us we all are kin."
- },
- {
   "time": "2026-11-23 17:00",
   "temp_c": 17.0,
   "temp_f": 63,
@@ -1598,5 +1590,13 @@
   "humidity": 83,
   "lines": 8,
   "poem": "And tread it 'neath my\nfeet,\nThat make poetic\nsymbols\nTo be a Negro in a day\nlike\nHer _soul_, proud fool,\nher"
+ },
+ {
+  "time": "2026-12-03 22:00",
+  "temp_c": 8.0,
+  "temp_f": 46,
+  "humidity": 84,
+  "lines": 8,
+  "poem": "And o'er your happy\nsongs\nStood the old man's\nveins\nDeze eatin' folks may\ntell\nAnd tries to forget it\nhas"
  }
 ]

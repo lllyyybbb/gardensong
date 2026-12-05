@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-24 21:00",
-  "temp_c": 5.0,
-  "temp_f": 41,
-  "humidity": 59,
-  "lines": 6,
-  "poem": "Sugar sell fe\ntwo-an'-six!\nBy you will never,\nnever\nAnd rape their souls\nfor"
- },
- {
   "time": "2026-11-24 22:00",
   "temp_c": 5.0,
   "temp_f": 41,
@@ -1598,5 +1590,13 @@
   "humidity": 87,
   "lines": 8,
   "poem": "Stood frowning 'gainst the\nearth\nSo dey k'lated eberyt'ing;\nAn' stops dis ha't f'um\nsighin'!\nFor Thy tender mercies,\nabiding\nNo rubies can compare."
+ },
+ {
+  "time": "2026-12-05 14:00",
+  "temp_c": 18.0,
+  "temp_f": 64,
+  "humidity": 84,
+  "lines": 8,
+  "poem": "I paused because I did not see\nThe roaring world without,\ncareless\nAnd if I, a pagan, worshiped at\nits\nAn' de watah stan's so quiet\nlak\nThey knew the fatal news that"
  }
 ]

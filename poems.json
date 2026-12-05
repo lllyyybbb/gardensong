@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-24 22:00",
-  "temp_c": 5.0,
-  "temp_f": 41,
-  "humidity": 60,
-  "lines": 6,
-  "poem": "Stop! Stop! How dare\nI shall go swiftly\nto dance for us,\"\nthe men who have\nwoven\nBut heaven grows"
- },
- {
   "time": "2026-11-24 23:00",
   "temp_c": 4.0,
   "temp_f": 39,
@@ -1598,5 +1590,13 @@
   "humidity": 84,
   "lines": 8,
   "poem": "I paused because I did not see\nThe roaring world without,\ncareless\nAnd if I, a pagan, worshiped at\nits\nAn' de watah stan's so quiet\nlak\nThey knew the fatal news that"
+ },
+ {
+  "time": "2026-12-05 17:00",
+  "temp_c": 17.0,
+  "temp_f": 63,
+  "humidity": 81,
+  "lines": 8,
+  "poem": "Refute our wilding minstrelsy.\nAlas! Lord God, deaf to\ncheers;\nTo enrol his name in golden\nsmiles\nThe great white witch you have\npassed\nJump back, honey, jump back."
  }
 ]

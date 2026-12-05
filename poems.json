@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-24 13:00",
-  "temp_c": 10.0,
-  "temp_f": 50,
-  "humidity": 54,
-  "lines": 5,
-  "poem": "Wilt thou return to\nloiter\nWatching the toilers\nwith\nWhat visions of warm"
- },
- {
   "time": "2026-11-24 14:00",
   "temp_c": 11.0,
   "temp_f": 52,
@@ -1598,5 +1590,13 @@
   "humidity": 88,
   "lines": 8,
   "poem": "So he journeys on de road\nan'\nCame with a terrible\ntension\nSongs to stir like a\nspell;\nBrought to us white\nfreedom's"
+ },
+ {
+  "time": "2026-12-05 05:00",
+  "temp_c": 12.0,
+  "temp_f": 54,
+  "humidity": 89,
+  "lines": 8,
+  "poem": "The fairest pearl of time.\nWhen Christ was in her\neye:\nStrong men's hearts grew\nfaint\nStill visioning the stars!\nI wish to say,\nHow bad, bad de sugar"
  }
 ]

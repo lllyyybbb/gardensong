@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-25 06:00",
-  "temp_c": 2.0,
-  "temp_f": 36,
-  "humidity": 60,
-  "lines": 6,
-  "poem": "And a fair blue\nstream,\nHe's pappy's pa'dner\nan'\nShe pointed to the\nwaters"
- },
- {
   "time": "2026-11-25 08:00",
   "temp_c": 3.0,
   "temp_f": 37,
@@ -1598,5 +1590,13 @@
   "humidity": 91,
   "lines": 8,
   "poem": "Clean heart, clear brain,\nstrong\nAnd the passers-by come\nfew\nThese sober walls of\nweathered\nChrist washed the feet of\nJudas!"
+ },
+ {
+  "time": "2026-12-06 00:00",
+  "temp_c": 11.0,
+  "temp_f": 52,
+  "humidity": 91,
+  "lines": 8,
+  "poem": "Rest for days that are\npast,\n\"Merely a Negro\"--in a\nday\nSweet with the madness of\na\nDat I could not tell\ntheir hands"
  }
 ]

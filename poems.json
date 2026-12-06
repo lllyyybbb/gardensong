@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-25 17:00",
-  "temp_c": 8.0,
-  "temp_f": 46,
-  "humidity": 62,
-  "lines": 6,
-  "poem": "This badge of the\nfight;\nRemember that men reap\nThe Negro bound with\nservile\nAh, heart of its secret"
- },
- {
   "time": "2026-11-25 18:00",
   "temp_c": 7.0,
   "temp_f": 45,
@@ -1598,5 +1590,13 @@
   "humidity": 82,
   "lines": 8,
   "poem": "A hand invisible leads\non\nFrom God's dwelling on\nthe men of dusk and the\nwhite.\nAnd He looked around and\nsaid,\nIn de early"
+ },
+ {
+  "time": "2026-12-06 09:00",
+  "temp_c": 10.0,
+  "temp_f": 50,
+  "humidity": 79,
+  "lines": 8,
+  "poem": "An' teach him right fum\nwrong\n'Long de lovah's lane.\nAn' him felt an inward\npeace,\nOut on the benches\ndaubed\nRome with all her"
  }
 ]

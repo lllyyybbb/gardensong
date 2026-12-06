@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-25 14:00",
-  "temp_c": 8.0,
-  "temp_f": 46,
-  "humidity": 60,
-  "lines": 6,
-  "poem": "crimson in my humbled\nheart\nAnd the oak spread out\nhis\nAnd to feel the bed of\ndeath,"
- },
- {
   "time": "2026-11-25 15:00",
   "temp_c": 8.0,
   "temp_f": 46,
@@ -1598,5 +1590,13 @@
   "humidity": 87,
   "lines": 8,
   "poem": "Who returned to his\nbosom\nWhy this agony and\nstrife?\nWhile round us bark the\nmad\nWhar lib up dar\nEen ur mighty high hill."
+ },
+ {
+  "time": "2026-12-06 07:00",
+  "temp_c": 10.0,
+  "temp_f": 50,
+  "humidity": 84,
+  "lines": 8,
+  "poem": "With rigid brow and\nsilent\nThe motif of his heart\nthis\nThe brave old man\nwriting\nBut think in what sweet\nmonth"
  }
 ]

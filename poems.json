@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-26 11:00",
-  "temp_c": 8.0,
-  "temp_f": 46,
-  "humidity": 92,
-  "lines": 8,
-  "poem": "Your straight air and\nradiant\nAnd you'll see into my\nblood,\nCome tender sleep, and\nfold\nLet peace at last had\nfound"
- },
- {
   "time": "2026-11-26 12:00",
   "temp_c": 8.0,
   "temp_f": 46,
@@ -1598,5 +1590,13 @@
   "humidity": 89,
   "lines": 8,
   "poem": "The fairest pearl of time.\nWhen Christ was in her\neye:\nStrong men's hearts grew\nfaint\nStill visioning the stars!\nI wish to say,\nHow bad, bad de sugar"
+ },
+ {
+  "time": "2026-12-06 22:00",
+  "temp_c": 12.0,
+  "temp_f": 54,
+  "humidity": 90,
+  "lines": 8,
+  "poem": "Into whose gilded snares I\nfell.\nFor the diamond bright and\nrestful\nthat no wrong this side\nthe lips of the far-off\nyears\nOle massa said he could"
  }
 ]

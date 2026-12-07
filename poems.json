@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-26 23:00",
-  "temp_c": 11.0,
-  "temp_f": 52,
-  "humidity": 96,
-  "lines": 8,
-  "poem": "An' de toofsumnis ub\ntuckey\nWould learn to scorn our\nname,\nPerchance within that\nfateful\nTo grieve o'er flowerful\nfaëry."
- },
- {
   "time": "2026-11-27 00:00",
   "temp_c": 11.0,
   "temp_f": 52,
@@ -1598,5 +1590,13 @@
   "humidity": 91,
   "lines": 8,
   "poem": "Where I can write the stuff\nthe innocent crucified for\nthe men of dusk and the\nfattened\nOnly the swallow-twittering\neaves.\nBut the reapers had left in\nthe men of dusk and the"
+ },
+ {
+  "time": "2026-12-07 07:00",
+  "temp_c": 15.0,
+  "temp_f": 59,
+  "humidity": 92,
+  "lines": 8,
+  "poem": "I need not gloom my days with\nfutile\nInto the sadness that\nfollows--to\nA rock, for ages, stern and\nhigh,\nAll his hope of life sold to\nme"
  }
 ]

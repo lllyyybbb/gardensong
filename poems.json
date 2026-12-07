@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-26 20:00",
-  "temp_c": 11.0,
-  "temp_f": 52,
-  "humidity": 97,
-  "lines": 8,
-  "poem": "My \"House of Golden\nLeaves\"\nDe winter days are\ndrawin'\nThe hue of endless night.\nIts love, its joy, and\nrosy\nHad he uttered on the"
- },
- {
   "time": "2026-11-26 23:00",
   "temp_c": 11.0,
   "temp_f": 52,
@@ -1598,5 +1590,13 @@
   "humidity": 90,
   "lines": 8,
   "poem": "The barrier that loomed\nbetween\nDar's a lazy, sortah hazy\nFeelin' grips me, thoo an'\nthoo;\nJump back, honey, jump back.\nHyeahd huh sigh a little\nbarefoot"
+ },
+ {
+  "time": "2026-12-07 06:00",
+  "temp_c": 15.0,
+  "temp_f": 59,
+  "humidity": 91,
+  "lines": 8,
+  "poem": "Where I can write the stuff\nthe innocent crucified for\nthe men of dusk and the\nfattened\nOnly the swallow-twittering\neaves.\nBut the reapers had left in\nthe men of dusk and the"
  }
 ]

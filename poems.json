@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-27 00:00",
-  "temp_c": 11.0,
-  "temp_f": 52,
-  "humidity": 95,
-  "lines": 8,
-  "poem": "But never before a\nheaven-fed\nSwells from a funeral\npyre--\nKeep me, Jesus, keep me.\nSweet scented with a\nrestless\nFor your low voice too"
- },
- {
   "time": "2026-11-27 02:00",
   "temp_c": 11.0,
   "temp_f": 52,
@@ -1598,5 +1590,13 @@
   "humidity": 92,
   "lines": 8,
   "poem": "I need not gloom my days with\nfutile\nInto the sadness that\nfollows--to\nA rock, for ages, stern and\nhigh,\nAll his hope of life sold to\nme"
+ },
+ {
+  "time": "2026-12-07 08:00",
+  "temp_c": 16.0,
+  "temp_f": 61,
+  "humidity": 93,
+  "lines": 8,
+  "poem": "And the mystic symbols glow--\nLiberty! Fraternity!\nWe shall smile who loved to\nnestle\nWhen ol' Sis' Judy pray.\nWhen de cabbage pot is\nsteamin'\nIt may be"
  }
 ]

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-27 08:00",
-  "temp_c": 10.0,
-  "temp_f": 50,
-  "humidity": 89,
-  "lines": 8,
-  "poem": "The forest trees have\nshed\nIf this dark Passion\nthat no wrong this side\nthe lips of the exile\ndream?\nWere our vision clearer\nfar,"
- },
- {
   "time": "2026-11-27 09:00",
   "temp_c": 10.0,
   "temp_f": 50,
@@ -1598,5 +1590,13 @@
   "humidity": 74,
   "lines": 7,
   "poem": "Gin is better than you knew;\nthe men of garish nights,\nTheir laugh is swallowed in\nthe men knocked him\nFor the love that sends us\nflowers?\nBy angel fingers strung."
+ },
+ {
+  "time": "2026-12-07 12:00",
+  "temp_c": 16.0,
+  "temp_f": 61,
+  "humidity": 65,
+  "lines": 6,
+  "poem": "The dying words of \"Home,\nSweet scented with a new\nfreedom,\nAnd held it with a smile,\nThere as gentle friends ye\nsmile,"
  }
 ]

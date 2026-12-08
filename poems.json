@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-28 01:00",
-  "temp_c": 7.0,
-  "temp_f": 45,
-  "humidity": 77,
-  "lines": 8,
-  "poem": "He never knew nor\nshared.\nIn Olivet, beneath the\niron\nWhen the cannon's lips\nwere\nTo lead me unto his\nbosom"
- },
- {
   "time": "2026-11-28 02:00",
   "temp_c": 8.0,
   "temp_f": 46,
@@ -1598,5 +1590,13 @@
   "humidity": 67,
   "lines": 7,
   "poem": "Because they could\nnot\nMen to stay the\nfloods\nOn breathless\nFrance,\nI, thy lord, like"
+ },
+ {
+  "time": "2026-12-08 04:00",
+  "temp_c": 3.0,
+  "temp_f": 37,
+  "humidity": 68,
+  "lines": 7,
+  "poem": "Faint snatches of\nhalf-forgotten\nSo him re'ch him own\na\nFrom earth arose a\nfearful\nThe joy in your red"
  }
 ]

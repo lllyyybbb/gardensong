@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-27 19:00",
-  "temp_c": 9.0,
-  "temp_f": 48,
-  "humidity": 75,
-  "lines": 8,
-  "poem": "But you have gentle\ncompassion;\nOf severed hearts again\nmade\nI want to die while you\nlove\nFrom the leagued lying\nof Peace hovering over"
- },
- {
   "time": "2026-11-27 20:00",
   "temp_c": 9.0,
   "temp_f": 48,
@@ -1598,5 +1590,13 @@
   "humidity": 58,
   "lines": 6,
   "poem": "Bewildered we are, and\npassion-tost,\nWhose music lulls our\nburning\nJump back, honey, jump\nback."
+ },
+ {
+  "time": "2026-12-07 23:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 59,
+  "lines": 6,
+  "poem": "All bow to thy\nbreast.\nLighting the purple\napples\nEvery fool has got a\nhobby,"
  }
 ]

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-28 17:00",
-  "temp_c": 12.0,
-  "temp_f": 54,
-  "humidity": 60,
-  "lines": 6,
-  "poem": "Or where the poor will\nknow\nIn the packed cars the\nfans\nAnd a fair and I hear the\nhalting"
- },
- {
   "time": "2026-11-28 18:00",
   "temp_c": 11.0,
   "temp_f": 52,
@@ -1598,5 +1590,13 @@
   "humidity": 56,
   "lines": 6,
   "poem": "Liberty! Fraternity!\nWe may join hungry,\nunderstanding\nDays to follow after,\nJoys of life\nOf the saints all"
+ },
+ {
+  "time": "2026-12-08 15:00",
+  "temp_c": 10.0,
+  "temp_f": 50,
+  "humidity": 54,
+  "lines": 5,
+  "poem": "Wilt thou return to\nloiter\nWatching the toilers\nwith\nWhat visions of warm"
  }
 ]

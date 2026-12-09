@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-29 17:00",
-  "temp_c": 13.0,
-  "temp_f": 55,
-  "humidity": 59,
-  "lines": 6,
-  "poem": "So dey kissed an' kissed\nagain,\nPurtty white satin ves',\nGole braid ercross de\nches';\nAnd I have some startling"
- },
- {
   "time": "2026-11-29 18:00",
   "temp_c": 12.0,
   "temp_f": 54,
@@ -1598,5 +1590,13 @@
   "humidity": 65,
   "lines": 6,
   "poem": "In the tents of\nprincely\nFo' mah ol' gran'ma\nalways\nFor mothers who dwell\n'neath"
+ },
+ {
+  "time": "2026-12-09 12:00",
+  "temp_c": 7.0,
+  "temp_f": 45,
+  "humidity": 61,
+  "lines": 6,
+  "poem": "Go spread the glad\nDecember\nTransfigured, bathed\nin March; there is a\ngood\nHyah 'im scol' 'is"
  }
 ]

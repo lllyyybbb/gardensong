@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-29 14:00",
-  "temp_c": 14.0,
-  "temp_f": 57,
-  "humidity": 58,
-  "lines": 6,
-  "poem": "No engines shrieking rescue\nstorm\nBy this narcotic thought: I\nknow\nYour guarded life too\nexquisitely"
- },
- {
   "time": "2026-11-29 17:00",
   "temp_c": 13.0,
   "temp_f": 55,
@@ -1598,5 +1590,13 @@
   "humidity": 70,
   "lines": 7,
   "poem": "Will some kind one\ndirect\nI am a thing not\nnew,\nSometimes the north\nwind\nAnd God walked, and"
+ },
+ {
+  "time": "2026-12-09 11:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 65,
+  "lines": 6,
+  "poem": "In the tents of\nprincely\nFo' mah ol' gran'ma\nalways\nFor mothers who dwell\n'neath"
  }
 ]

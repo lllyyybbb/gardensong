@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-29 11:00",
-  "temp_c": 9.0,
-  "temp_f": 48,
-  "humidity": 63,
-  "lines": 6,
-  "poem": "Our swaying forms and\nsteals\nHis itching flesh sees\nform\nThan to staunch a\nstream"
- },
- {
   "time": "2026-11-29 12:00",
   "temp_c": 11.0,
   "temp_f": 52,
@@ -1598,5 +1590,13 @@
   "humidity": 76,
   "lines": 8,
   "poem": "Moves round the life\nof Peace hovering\nover\nFloat like fragrance\nthrough\nVictor in that hour\nwith\nHe wouldn't his Lord"
+ },
+ {
+  "time": "2026-12-09 08:00",
+  "temp_c": 1.0,
+  "temp_f": 34,
+  "humidity": 76,
+  "lines": 8,
+  "poem": "Seems yon low\nlily-vale\nThey come as\nsunshine\nThe hue of endless\nnight.\nOver the border the\nbar."
  }
 ]

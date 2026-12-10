@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-30 16:00",
-  "temp_c": 13.0,
-  "temp_f": 55,
-  "humidity": 59,
-  "lines": 6,
-  "poem": "So dey kissed an' kissed\nagain,\nPurtty white satin ves',\nGole braid ercross de\nches';\nAnd I have some startling"
- },
- {
   "time": "2026-11-30 17:00",
   "temp_c": 12.0,
   "temp_f": 54,
@@ -1598,5 +1590,13 @@
   "humidity": 67,
   "lines": 7,
   "poem": "For the river\nGod help our native land,\nAnd give me--meekly to do\nmy songs of love and\nlife,\nContemplating the\nstrange,"
+ },
+ {
+  "time": "2026-12-10 17:00",
+  "temp_c": 10.0,
+  "temp_f": 50,
+  "humidity": 69,
+  "lines": 7,
+  "poem": "Mechanics of this\nperfect\nThe music of all the\nfetters\nEver'body list'nin',\nIn the tents of princely\nAbram"
  }
 ]

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-01 11:00",
-  "temp_c": 6.0,
-  "temp_f": 43,
-  "humidity": 64,
-  "lines": 6,
-  "poem": "No ca' how dem boy\nmight\nHis people's gift of\nsong.\nThe strength go\nebbing"
- },
- {
   "time": "2026-12-01 12:00",
   "temp_c": 7.0,
   "temp_f": 45,
@@ -1598,5 +1590,13 @@
   "humidity": 60,
   "lines": 6,
   "poem": "Brown bees that murmur\nsounds\nIn mountain fastnesses\nausterely\nHim set do'n an' begin\ncount"
+ },
+ {
+  "time": "2026-12-11 17:00",
+  "temp_c": 9.0,
+  "temp_f": 48,
+  "humidity": 61,
+  "lines": 6,
+  "poem": "Of justice in His hands\nCame the words that\nbrought\nOther children huddled\n'round\nWhile laughter lies"
  }
 ]

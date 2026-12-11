@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-11-30 20:00",
-  "temp_c": 9.0,
-  "temp_f": 48,
-  "humidity": 63,
-  "lines": 6,
-  "poem": "Our swaying forms and\nsteals\nHis itching flesh sees\nform\nThan to staunch a\nstream"
- },
- {
   "time": "2026-11-30 21:00",
   "temp_c": 8.0,
   "temp_f": 46,
@@ -1598,5 +1590,13 @@
   "humidity": 72,
   "lines": 7,
   "poem": "Of sullen stupor. Mark\nhim\nIt changed my sad and\ngloomy\nThat for which tens of\nthousands\nNo servile little fear"
+ },
+ {
+  "time": "2026-12-10 23:00",
+  "temp_c": 8.0,
+  "temp_f": 46,
+  "humidity": 73,
+  "lines": 7,
+  "poem": "The pea-dove sings, and\neach\nAn' now de man he sho'\nam\nCruelly they fiercely\nshowered\nIt could not win in"
  }
 ]

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-01 05:00",
-  "temp_c": 4.0,
-  "temp_f": 39,
-  "humidity": 68,
-  "lines": 7,
-  "poem": "'Mid swirling\nspangles,\nMy body like a\nliving\nCould he save us?\nAll the strength\nthat no man went"
- },
- {
   "time": "2026-12-01 06:00",
   "temp_c": 4.0,
   "temp_f": 39,
@@ -1598,5 +1590,13 @@
   "humidity": 75,
   "lines": 8,
   "poem": "And thinks not of his\nheart\nOh! the horror of\nthose\nOh, save the boys.\nYe well might melt to\ntears.\nAnd buy me chains of"
+ },
+ {
+  "time": "2026-12-11 10:00",
+  "temp_c": 7.0,
+  "temp_f": 45,
+  "humidity": 73,
+  "lines": 7,
+  "poem": "Dey simpley idolize\nDat offen laffs an'\nselem\nWhen you set down at\nde\nThe wine-flushed,\nbold-eyed"
  }
 ]

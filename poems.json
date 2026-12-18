@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-02 07:00",
-  "temp_c": 2.0,
-  "temp_f": 36,
-  "humidity": 77,
-  "lines": 8,
-  "poem": "Swells from a\nconscious\nMockin'-bird was\nsingin'\nRome had gathered\nbeasts\nI shall return to\nearth's"
- },
- {
   "time": "2026-12-02 09:00",
   "temp_c": 2.0,
   "temp_f": 36,
@@ -1598,5 +1590,13 @@
   "humidity": 59,
   "lines": 6,
   "poem": "And rocks and stones,\nif\nFor God's great cause\nto dance for us,\" the\nrough\nSprung up and found in"
+ },
+ {
+  "time": "2026-12-18 17:00",
+  "temp_c": 8.0,
+  "temp_f": 46,
+  "humidity": 56,
+  "lines": 6,
+  "poem": "Had been fiercely\nstricken\nAnd I am not a word the\nsum\nAnd the water all was\ndancing--save"
  }
 ]

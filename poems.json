@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-02 17:00",
-  "temp_c": 9.0,
-  "temp_f": 48,
-  "humidity": 71,
-  "lines": 7,
-  "poem": "O! whut a ban'!\nCose, we all clasped\nhands\nSo oft our hearts,\nAnd live in arrogance,\nsin\nAnd scanned each cruel"
- },
- {
   "time": "2026-12-02 18:00",
   "temp_c": 8.0,
   "temp_f": 46,
@@ -1598,5 +1590,13 @@
   "humidity": 63,
   "lines": 6,
   "poem": "Big an' little,\nfaces\nDat's de way it's\nwrit,\nHas come, has come!\nA jewel that grew"
+ },
+ {
+  "time": "2026-12-19 09:00",
+  "temp_c": 3.0,
+  "temp_f": 37,
+  "humidity": 62,
+  "lines": 6,
+  "poem": "The dear old Ned is\nbraying,\nThe broad moonlight\nand\nAnd thoughts of\nancient"
  }
 ]

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-02 10:00",
-  "temp_c": 4.0,
-  "temp_f": 39,
-  "humidity": 74,
-  "lines": 7,
-  "poem": "crucified Christ:\n_What\nWashing windows and\nscrubbing\nLife as tender as\nyoung\nAn' w'en I's"
- },
- {
   "time": "2026-12-02 11:00",
   "temp_c": 5.0,
   "temp_f": 41,
@@ -1598,5 +1590,13 @@
   "humidity": 58,
   "lines": 6,
   "poem": "Bewildered we are, and\npassion-tost,\nWhose music lulls our\nburning\nJump back, honey, jump\nback."
+ },
+ {
+  "time": "2026-12-18 19:00",
+  "temp_c": 7.0,
+  "temp_f": 45,
+  "humidity": 60,
+  "lines": 6,
+  "poem": "The vault was void,\nbut\nSlender, silvery\ndrumsticks,\nMy Limousine-Lady\nknows"
  }
 ]

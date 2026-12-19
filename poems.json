@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-02 22:00",
-  "temp_c": 5.0,
-  "temp_f": 41,
-  "humidity": 80,
-  "lines": 8,
-  "poem": "But be content to\ngaze\nTo change thy\nweariness\nIs precious in His\nown\nAnd scorned the\ntempest"
- },
- {
   "time": "2026-12-03 02:00",
   "temp_c": 5.0,
   "temp_f": 41,
@@ -1598,5 +1590,13 @@
   "humidity": 53,
   "lines": 5,
   "poem": "To mix with nuts and\nhome-made\nOf the saints all\ncrowned\nMy lips that set a"
+ },
+ {
+  "time": "2026-12-19 14:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 52,
+  "lines": 5,
+  "poem": "Led by the sand,\nCould weep just once\nagain.\nPappy do' know whut\nI'd"
  }
 ]

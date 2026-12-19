@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-02 16:00",
-  "temp_c": 10.0,
-  "temp_f": 50,
-  "humidity": 67,
-  "lines": 7,
-  "poem": "The torch of gold\nwithout\nAnd worried waiters,\nsome\nThe sunshine fade into\nnight,\nTo clasp you now and"
- },
- {
   "time": "2026-12-02 17:00",
   "temp_c": 9.0,
   "temp_f": 48,
@@ -1598,5 +1590,13 @@
   "humidity": 64,
   "lines": 6,
   "poem": "Then wearily turned\nunto\nAh lak yo' walk, Ah\nlak\nThe golden gates of\ndeath."
+ },
+ {
+  "time": "2026-12-19 08:00",
+  "temp_c": 3.0,
+  "temp_f": 37,
+  "humidity": 63,
+  "lines": 6,
+  "poem": "Big an' little,\nfaces\nDat's de way it's\nwrit,\nHas come, has come!\nA jewel that grew"
  }
 ]

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-03 17:00",
-  "temp_c": 12.0,
-  "temp_f": 54,
-  "humidity": 72,
-  "lines": 7,
-  "poem": "For such atoms as we look\nback\nHe floundered in a day\nlike\nThe tired cars go\ngrumbling\nLet holy horror blanch"
- },
- {
   "time": "2026-12-03 18:00",
   "temp_c": 10.0,
   "temp_f": 50,
@@ -1598,5 +1590,13 @@
   "humidity": 66,
   "lines": 7,
   "poem": "The dream is\nlovelier\nShowed sorrow in\nscorn.\nIt changed my sad\nfate.\nMah appetite begun"
+ },
+ {
+  "time": "2026-12-20 05:00",
+  "temp_c": 0.0,
+  "temp_f": 32,
+  "humidity": 67,
+  "lines": 7,
+  "poem": "Fur my hom' I am not\nfiend\nI shall return\nagain,\nFor the peace of God\ndoth\nBut yo' sweet smile"
  }
 ]

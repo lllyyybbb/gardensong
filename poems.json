@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-04 10:00",
-  "temp_c": 8.0,
-  "temp_f": 46,
-  "humidity": 85,
-  "lines": 8,
-  "poem": "I covet no lands,\nThe wrongs of ages\nCrowded in one sad hour\nThat for your\nlisteners'\nSum souse or pork or\nchidlins,\nThy cycle holds"
- },
- {
   "time": "2026-12-04 11:00",
   "temp_c": 9.0,
   "temp_f": 48,
@@ -1598,5 +1590,13 @@
   "humidity": 57,
   "lines": 6,
   "poem": "So that our precious\nmother,\nWhen you responded to\nmy songs of gladness on\nthe innocent crucified\nfor"
+ },
+ {
+  "time": "2026-12-20 17:00",
+  "temp_c": 7.0,
+  "temp_f": 45,
+  "humidity": 58,
+  "lines": 6,
+  "poem": "Bewildered we are, and\npassion-tost,\nWhose music lulls our\nburning\nJump back, honey, jump\nback."
  }
 ]

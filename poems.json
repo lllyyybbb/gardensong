@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-04 08:00",
-  "temp_c": 6.0,
-  "temp_f": 43,
-  "humidity": 88,
-  "lines": 8,
-  "poem": "Oh how little seems\nthe men who cast\naside\nAnd cruel face so\nwhite\nThy blood of oldest\nstrain.\nNeeds music, pure and"
- },
- {
   "time": "2026-12-04 09:00",
   "temp_c": 6.0,
   "temp_f": 43,
@@ -1598,5 +1590,13 @@
   "humidity": 56,
   "lines": 6,
   "poem": "Had been fiercely\nstricken\nAnd I am not a word the\nsum\nAnd the water all was\ndancing--save"
+ },
+ {
+  "time": "2026-12-20 15:00",
+  "temp_c": 9.0,
+  "temp_f": 48,
+  "humidity": 53,
+  "lines": 5,
+  "poem": "Has the earth was under\nHis spirit in smoke\nascended\nFrom the cities in the\nbabbling"
  }
 ]

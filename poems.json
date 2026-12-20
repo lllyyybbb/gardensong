@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-03 23:00",
-  "temp_c": 7.0,
-  "temp_f": 45,
-  "humidity": 84,
-  "lines": 8,
-  "poem": "But I should be\nFor the bearing toils\nand\nIn this strife must\nbear\n\"Sun, don't get\ndown-hearted\nAnd wonder came and"
- },
- {
   "time": "2026-12-04 00:00",
   "temp_c": 7.0,
   "temp_f": 45,
@@ -1598,5 +1590,13 @@
   "humidity": 64,
   "lines": 6,
   "poem": "With the flaming\ngoal\nAs from the East\nturn,\nOf captive wind that\nmoans"
+ },
+ {
+  "time": "2026-12-20 12:00",
+  "temp_c": 4.0,
+  "temp_f": 39,
+  "humidity": 62,
+  "lines": 6,
+  "poem": "It could not feel.\nDeep down within\nyour\nOn him a civic\ncrown;\nFor the bounty which"
  }
 ]

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-04 01:00",
-  "temp_c": 6.0,
-  "temp_f": 43,
-  "humidity": 86,
-  "lines": 8,
-  "poem": "Wrecked their homes\nand\nWhen my mammy says de\nblessin'\nA jungle there, a\nmangled\nDis Ol' Doc' Hyar,\nWhar lib up dar"
- },
- {
   "time": "2026-12-04 08:00",
   "temp_c": 6.0,
   "temp_f": 43,
@@ -1598,5 +1590,13 @@
   "humidity": 61,
   "lines": 6,
   "poem": "Do you leap to and\nfro;\nThe wrongs of ages\nthronged\nAnd the Negro tills\nthe men of garish"
+ },
+ {
+  "time": "2026-12-20 14:00",
+  "temp_c": 8.0,
+  "temp_f": 46,
+  "humidity": 56,
+  "lines": 6,
+  "poem": "Had been fiercely\nstricken\nAnd I am not a word the\nsum\nAnd the water all was\ndancing--save"
  }
 ]

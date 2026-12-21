@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-04 16:00",
-  "temp_c": 13.0,
-  "temp_f": 55,
-  "humidity": 73,
-  "lines": 7,
-  "poem": "A house that shall last\nforever,\nOur hearts his lyric\nthrone;\nThis stern but just decree,\nThat suddenly and\nquiveringly"
- },
- {
   "time": "2026-12-04 17:00",
   "temp_c": 13.0,
   "temp_f": 55,
@@ -1598,5 +1590,13 @@
   "humidity": 66,
   "lines": 7,
   "poem": "Will gather your\nharvest\nThey'll call me\npoetry\nOh little Christ,\nwhy\nHere the sausage and"
+ },
+ {
+  "time": "2026-12-20 22:00",
+  "temp_c": 3.0,
+  "temp_f": 37,
+  "humidity": 68,
+  "lines": 7,
+  "poem": "Faint snatches of\nhalf-forgotten\nSo him re'ch him own\na\nFrom earth arose a\nfearful\nThe joy in your red"
  }
 ]

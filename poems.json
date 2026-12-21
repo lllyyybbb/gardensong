@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-05 14:00",
-  "temp_c": 18.0,
-  "temp_f": 64,
-  "humidity": 84,
-  "lines": 8,
-  "poem": "I paused because I did not see\nThe roaring world without,\ncareless\nAnd if I, a pagan, worshiped at\nits\nAn' de watah stan's so quiet\nlak\nThey knew the fatal news that"
- },
- {
   "time": "2026-12-05 17:00",
   "temp_c": 17.0,
   "temp_f": 63,
@@ -1598,5 +1590,13 @@
   "humidity": 57,
   "lines": 6,
   "poem": "To plant the roots of\ncoming\nLike priceless treasures\nsinking\nTo ease the burdens of\nmen,"
+ },
+ {
+  "time": "2026-12-21 16:00",
+  "temp_c": 11.0,
+  "temp_f": 52,
+  "humidity": 58,
+  "lines": 6,
+  "poem": "And furl the banners\nstained\nClose to his race.\nLong hath this mocked me:\naye\nTo call out dishes for"
  }
 ]

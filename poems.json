@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-05 17:00",
-  "temp_c": 17.0,
-  "temp_f": 63,
-  "humidity": 81,
-  "lines": 8,
-  "poem": "Refute our wilding minstrelsy.\nAlas! Lord God, deaf to\ncheers;\nTo enrol his name in golden\nsmiles\nThe great white witch you have\npassed\nJump back, honey, jump back."
- },
- {
   "time": "2026-12-05 18:00",
   "temp_c": 16.0,
   "temp_f": 61,
@@ -1598,5 +1590,13 @@
   "humidity": 58,
   "lines": 6,
   "poem": "And furl the banners\nstained\nClose to his race.\nLong hath this mocked me:\naye\nTo call out dishes for"
+ },
+ {
+  "time": "2026-12-21 17:00",
+  "temp_c": 10.0,
+  "temp_f": 50,
+  "humidity": 58,
+  "lines": 6,
+  "poem": "With the flaming sword\nof fortune that I was an\noutcast\nWhen you and I am burned\nwith\nI do not fear to face"
  }
 ]

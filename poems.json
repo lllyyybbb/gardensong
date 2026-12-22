@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-06 00:00",
-  "temp_c": 11.0,
-  "temp_f": 52,
-  "humidity": 91,
-  "lines": 8,
-  "poem": "Rest for days that are\npast,\n\"Merely a Negro\"--in a\nday\nSweet with the madness of\na\nDat I could not tell\ntheir hands"
- },
- {
   "time": "2026-12-06 01:00",
   "temp_c": 11.0,
   "temp_f": 52,
@@ -1598,5 +1590,13 @@
   "humidity": 71,
   "lines": 7,
   "poem": "These truly are the\nred\nSeven-fold months in\nFlanders\nAnd the other of the\nsea,\nComing from the"
+ },
+ {
+  "time": "2026-12-21 23:00",
+  "temp_c": 4.0,
+  "temp_f": 39,
+  "humidity": 72,
+  "lines": 7,
+  "poem": "She pointed to the\nshining\nWaited, watched and\nhoped\nUr bu's' my froat\nwid\nBecause he had no"
  }
 ]

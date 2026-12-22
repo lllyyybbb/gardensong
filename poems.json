@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-05 20:00",
-  "temp_c": 14.0,
-  "temp_f": 57,
-  "humidity": 89,
-  "lines": 8,
-  "poem": "An' er acre o' groun',\nVines agrowin' on it,\nKaze it jes won't be denied;\nIts love, its joy, and rosy\nlight,\nOut in the\neucharis\nBefore sex tamed your"
- },
- {
   "time": "2026-12-05 21:00",
   "temp_c": 13.0,
   "temp_f": 55,
@@ -1598,5 +1590,13 @@
   "humidity": 66,
   "lines": 7,
   "poem": "There passes across my\nceiling\nSuch a gift that even\nheaven\nTill our world, so\nworn\nLost in death dimmed"
+ },
+ {
+  "time": "2026-12-21 20:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 68,
+  "lines": 7,
+  "poem": "Deze eatin' folks may\ntell\nO, brothers mine,\ntake\nTelling us we all\ntread.\n'Long de lovah's"
  }
 ]

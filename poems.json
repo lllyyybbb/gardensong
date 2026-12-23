@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-07 16:00",
-  "temp_c": 13.0,
-  "temp_f": 55,
-  "humidity": 50,
-  "lines": 5,
-  "poem": "Who the mazy dance did\ntread,\nThe band of Gideon roam the\nsky\nThe black, the brown"
- },
- {
   "time": "2026-12-07 17:00",
   "temp_c": 12.0,
   "temp_f": 54,
@@ -1598,5 +1590,13 @@
   "humidity": 81,
   "lines": 8,
   "poem": "But he our comrade good and\ngrand,\nFlushed with the drape\nOf thy Saviour, Lord and\nGideon.\"\nI have no offering but my\nlife,\nWhile dem pickny belly"
+ },
+ {
+  "time": "2026-12-23 15:00",
+  "temp_c": 13.0,
+  "temp_f": 55,
+  "humidity": 82,
+  "lines": 8,
+  "poem": "Master write that I feel\nthat no wrong this side the\ngate\nFeasting upon blackberries\nin March; there is a\nblight.\nIs a fiery steed.\nAnd to beautify the pathway"
  }
 ]

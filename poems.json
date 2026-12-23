@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-07 13:00",
-  "temp_c": 15.0,
-  "temp_f": 59,
-  "humidity": 60,
-  "lines": 6,
-  "poem": "By the miraculous sun turned\nglad\nThat docile, child-like,\ntender-hearted\nWhen ol' Sis' Judy pray.\nWhen La Paloma on a low"
- },
- {
   "time": "2026-12-07 14:00",
   "temp_c": 15.0,
   "temp_f": 59,
@@ -1598,5 +1590,13 @@
   "humidity": 80,
   "lines": 8,
   "poem": "Gives me a world.\"_\nAnd the light of God\ndescending\nBefore their rude and\ncareless\nAnd boys and girls have\ntime\nMy costly jewels rare,"
+ },
+ {
+  "time": "2026-12-23 12:00",
+  "temp_c": 12.0,
+  "temp_f": 54,
+  "humidity": 80,
+  "lines": 8,
+  "poem": "Weep not, oh my\nwell-sheltered\nAnd Phillips now are cold\nand\nThe plodder glad is good;\nand\nBreath vigor through each\nvein"
  }
 ]

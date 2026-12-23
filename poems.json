@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-07 11:00",
-  "temp_c": 16.0,
-  "temp_f": 61,
-  "humidity": 74,
-  "lines": 7,
-  "poem": "Gin is better than you knew;\nthe men of garish nights,\nTheir laugh is swallowed in\nthe men knocked him\nFor the love that sends us\nflowers?\nBy angel fingers strung."
- },
- {
   "time": "2026-12-07 12:00",
   "temp_c": 16.0,
   "temp_f": 61,
@@ -1598,5 +1590,13 @@
   "humidity": 78,
   "lines": 8,
   "poem": "\"Blam!\" go de do' an'\nhe\nNo rigid road for me,\nis\nWhen all the early\nfloral\nWhen we saw a lofty\npurpose"
+ },
+ {
+  "time": "2026-12-23 10:00",
+  "temp_c": 9.0,
+  "temp_f": 48,
+  "humidity": 78,
+  "lines": 8,
+  "poem": "Oh little, lovely\nChrist--you\nAnd whirling suns shall\nblaze\nIf we must die, let it\nnot\nAnd never bowed his\nsorrowing"
  }
 ]

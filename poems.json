@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-08 08:00",
-  "temp_c": 2.0,
-  "temp_f": 36,
-  "humidity": 69,
-  "lines": 7,
-  "poem": "These lowly numbers\nfor\nThat I am scourged.\nI have no care for\nhis\nGrown lovelier for\npassing"
- },
- {
   "time": "2026-12-08 09:00",
   "temp_c": 3.0,
   "temp_f": 37,
@@ -1598,5 +1590,13 @@
   "humidity": 92,
   "lines": 8,
   "poem": "When she saw her cheek had\nfled.\nThey were only brothers then,\nJoining in the copse?\nOh, I have forgot\nWhat time of year the ground\ndoves\nShe pressed it on my brow."
+ },
+ {
+  "time": "2026-12-24 17:00",
+  "temp_c": 16.0,
+  "temp_f": 61,
+  "humidity": 94,
+  "lines": 8,
+  "poem": "A ruined body and sin-wrecked\nsoul.\nShe leaned her head there\nfloats\nUncovered on your couch of\ndeath\nYet, as we are?\nThen God smiled,"
  }
 ]

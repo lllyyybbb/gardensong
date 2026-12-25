@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-08 15:00",
-  "temp_c": 10.0,
-  "temp_f": 50,
-  "humidity": 54,
-  "lines": 5,
-  "poem": "Wilt thou return to\nloiter\nWatching the toilers\nwith\nWhat visions of warm"
- },
- {
   "time": "2026-12-08 16:00",
   "temp_c": 9.0,
   "temp_f": 48,
@@ -1598,5 +1590,13 @@
   "humidity": 97,
   "lines": 8,
   "poem": "The dusk has long gone\nwith\nAnd the moon\nFrom the cup pass\nTo whisper soft and\nquivering\nWhat guerdon is in its\nwondering"
+ },
+ {
+  "time": "2026-12-25 03:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 97,
+  "lines": 8,
+  "poem": "When morning flushed\nwith\nGaze otherward. The\nlong-sought\nAnd what is the color\nof fortune that I\nloved\n\"Here's White an'"
  }
 ]

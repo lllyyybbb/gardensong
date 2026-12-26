@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-09 13:00",
-  "temp_c": 8.0,
-  "temp_f": 46,
-  "humidity": 59,
-  "lines": 6,
-  "poem": "An' I'm hongry, O, so\nberry,\nThan to staunch a\nstream\nWith all its living\nthings,"
- },
- {
   "time": "2026-12-09 14:00",
   "temp_c": 10.0,
   "temp_f": 50,
@@ -1598,5 +1590,13 @@
   "humidity": 69,
   "lines": 7,
   "poem": "The big bell's\ntollin'\nWhy we were left\nbehind.\nComes de music rare:\n\"O Shepa'd, dese, dy\npo'"
+ },
+ {
+  "time": "2026-12-26 00:00",
+  "temp_c": 1.0,
+  "temp_f": 34,
+  "humidity": 70,
+  "lines": 7,
+  "poem": "Gives song a\nnightless\nThe golden glory\nfills\nThen summer came,\nannounced\nThrough the long"
  }
 ]

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-09 09:00",
-  "temp_c": 2.0,
-  "temp_f": 36,
-  "humidity": 75,
-  "lines": 8,
-  "poem": "This sin-crushed\nheart\nLike a band of\nGideon\nBut you' jes' kin\ngimme\nThrust the strange\nintruder"
- },
- {
   "time": "2026-12-09 10:00",
   "temp_c": 4.0,
   "temp_f": 39,
@@ -1598,5 +1590,13 @@
   "humidity": 66,
   "lines": 7,
   "poem": "drowned by the fire\nof Peace is hovering\nover\nCoaxing the\nPleiades.\nIn yonder East\ntrembles"
+ },
+ {
+  "time": "2026-12-25 20:00",
+  "temp_c": 2.0,
+  "temp_f": 36,
+  "humidity": 68,
+  "lines": 7,
+  "poem": "Were mingled and\nmixed\nTo mask the meaning\nof Peace is hovering\nover\nGin is better than\nyou"
  }
 ]

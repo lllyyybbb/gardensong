@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-10 15:00",
-  "temp_c": 11.0,
-  "temp_f": 52,
-  "humidity": 66,
-  "lines": 7,
-  "poem": "Men warred against their\nfiercest\nHe floundered in a day\nlike\nNo light is there; none,\nsave\nBeauty, beauty, beauty!"
- },
- {
   "time": "2026-12-10 16:00",
   "temp_c": 11.0,
   "temp_f": 52,
@@ -1598,5 +1590,13 @@
   "humidity": 63,
   "lines": 6,
   "poem": "For Christless men,\nwith\nThe musty pages of\nold\nAnd all her\ndiscords--"
+ },
+ {
+  "time": "2026-12-26 19:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 62,
+  "lines": 6,
+  "poem": "But think in what\nsweet\neternal excellency, a\njoy\nLeopards bright, and\nfierce,"
  }
 ]

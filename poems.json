@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-11 12:00",
-  "temp_c": 9.0,
-  "temp_f": 48,
-  "humidity": 69,
-  "lines": 7,
-  "poem": "clawing within, to\nwhose\nThere is a blight.\nEternities before the\nfirst-born\n(While all de day nevah\nonce"
- },
- {
   "time": "2026-12-11 13:00",
   "temp_c": 10.0,
   "temp_f": 50,
@@ -1598,5 +1590,13 @@
   "humidity": 75,
   "lines": 8,
   "poem": "God hid the secret\nchambers\nVain--as it is\ndeath.\nThey hounded him,\nthey\nDown in lovah's\nlane."
+ },
+ {
+  "time": "2026-12-27 13:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 75,
+  "lines": 8,
+  "poem": "'Weh down Souf.\nI would rather die.\"\nThey shall see Him\nwhen\nGod of a fair blue\nstream,\nTo gaze upon earth's\nglorious"
  }
 ]

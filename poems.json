@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-10 18:00",
-  "temp_c": 10.0,
-  "temp_f": 50,
-  "humidity": 70,
-  "lines": 7,
-  "poem": "The wretched day was\ntheirs,\nAn' my heart o'erflows\nwith\nI want to die while you\nare the Free,\nThese chains, O brothers"
- },
- {
   "time": "2026-12-10 20:00",
   "temp_c": 9.0,
   "temp_f": 48,
@@ -1598,5 +1590,13 @@
   "humidity": 65,
   "lines": 6,
   "poem": "Then outspake this\ngrain\nI will not lose the\nhours\nLove glorious in his\nhands,"
+ },
+ {
+  "time": "2026-12-26 22:00",
+  "temp_c": 3.0,
+  "temp_f": 37,
+  "humidity": 69,
+  "lines": 7,
+  "poem": "Mah appetite begun\nto dance for us,\"\nthe men knocked him\ndown with a restless\nthrong,\nAn' w'en I's\na-layin'"
  }
 ]

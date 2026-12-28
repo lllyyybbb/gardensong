@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-11 20:00",
-  "temp_c": 7.0,
-  "temp_f": 45,
-  "humidity": 64,
-  "lines": 6,
-  "poem": "The drops refused to\nfall.\nBut looking at her\nfalsely-smiling\nOf the saints all\ncrowned"
- },
- {
   "time": "2026-12-11 22:00",
   "temp_c": 6.0,
   "temp_f": 43,
@@ -1598,5 +1590,13 @@
   "humidity": 81,
   "lines": 8,
   "poem": "She calmly met her\nfate,\nAnd Mary with the\nnew\nWho knew that men\nhave\nDe moon come up, de\nsun"
+ },
+ {
+  "time": "2026-12-27 20:00",
+  "temp_c": 5.0,
+  "temp_f": 41,
+  "humidity": 79,
+  "lines": 8,
+  "poem": "He feel dee pu's'\nden\nGole braid ercross\nde\nJust to guide his\nwandering\nThat stir the hidden\ndepths"
  }
 ]

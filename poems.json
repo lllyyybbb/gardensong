@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-18 13:00",
-  "temp_c": 8.0,
-  "temp_f": 46,
-  "humidity": 66,
-  "lines": 7,
-  "poem": "Well I know you are\nhere;\nDo not cheer, for lips\nare the Free,\nThese bloodshot eyes\nwere\nMaker-of-Sevens in the"
- },
- {
   "time": "2026-12-18 14:00",
   "temp_c": 10.0,
   "temp_f": 50,
@@ -1598,5 +1590,13 @@
   "humidity": 96,
   "lines": 8,
   "poem": "First to weave for\nEarth has no sex and\nyet\nMy manhood as a\nmatin's\nWhen he was a mighty\ntrumpet-call\nWhich will bring to"
+ },
+ {
+  "time": "2026-12-28 11:00",
+  "temp_c": 7.0,
+  "temp_f": 45,
+  "humidity": 95,
+  "lines": 8,
+  "poem": "A captive to my yellow\nleaves,\nShe sang and danced on\ngracefully\nHerald the hour for my\nlong\nThe golden-wingèd bird\nis"
  }
 ]

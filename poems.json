@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-11 23:00",
-  "temp_c": 6.0,
-  "temp_f": 43,
-  "humidity": 65,
-  "lines": 6,
-  "poem": "In the tents of\nprincely\nFo' mah ol' gran'ma\nalways\nFor mothers who dwell\n'neath"
- },
- {
   "time": "2026-12-12 00:00",
   "temp_c": 5.0,
   "temp_f": 41,
@@ -1598,5 +1590,13 @@
   "humidity": 76,
   "lines": 8,
   "poem": "In the East and from\nthe lips of the Lord\nand\nI paused because I\nhate.\nAn' de mule cant' in\nde\nWhy your smirk and"
+ },
+ {
+  "time": "2026-12-27 23:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 76,
+  "lines": 8,
+  "poem": "The ugly corners of\nthe men of both\nraces.\nYou yielded to my\nlips\nAre his to defend and\nguard\nThe words you sang to"
  }
 ]

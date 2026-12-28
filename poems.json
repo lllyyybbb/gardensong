@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-12 03:00",
-  "temp_c": 4.0,
-  "temp_f": 39,
-  "humidity": 68,
-  "lines": 7,
-  "poem": "'Mid swirling\nspangles,\nMy body like a\nliving\nCould he save us?\nAll the strength\nthat no man went"
- },
- {
   "time": "2026-12-12 04:00",
   "temp_c": 3.0,
   "temp_f": 37,
@@ -1598,5 +1590,13 @@
   "humidity": 82,
   "lines": 8,
   "poem": "Like softening to a\nstately\nFrom beckoning\nflowers\nThe drops refused to\nfall.\nThey swoop down for\none"
+ },
+ {
+  "time": "2026-12-28 02:00",
+  "temp_c": 5.0,
+  "temp_f": 41,
+  "humidity": 86,
+  "lines": 8,
+  "poem": "And bows and pins,\nand\nNor a hope to mek it\nglad?\"\nRise and fall\ntriumphant\nIt's lain there in\nthe men of both"
  }
 ]

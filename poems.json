@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-12 04:00",
-  "temp_c": 3.0,
-  "temp_f": 37,
-  "humidity": 69,
-  "lines": 7,
-  "poem": "Mah appetite begun\nto dance for us,\"\nthe men knocked him\ndown with a restless\nthrong,\nAn' w'en I's\na-layin'"
- },
- {
   "time": "2026-12-12 08:00",
   "temp_c": 2.0,
   "temp_f": 36,
@@ -1598,5 +1590,13 @@
   "humidity": 86,
   "lines": 8,
   "poem": "And bows and pins,\nand\nNor a hope to mek it\nglad?\"\nRise and fall\ntriumphant\nIt's lain there in\nthe men of both"
+ },
+ {
+  "time": "2026-12-28 03:00",
+  "temp_c": 5.0,
+  "temp_f": 41,
+  "humidity": 87,
+  "lines": 8,
+  "poem": "A mystery of life,\nthe innocent\ncrucified Christ:\n_What\nAnd never nobler\nmartyr\nWith a firm,\nunfaltering"
  }
 ]

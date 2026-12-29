@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-18 18:00",
-  "temp_c": 7.0,
-  "temp_f": 45,
-  "humidity": 58,
-  "lines": 6,
-  "poem": "Bewildered we are, and\npassion-tost,\nWhose music lulls our\nburning\nJump back, honey, jump\nback."
- },
- {
   "time": "2026-12-18 19:00",
   "temp_c": 7.0,
   "temp_f": 45,
@@ -1598,5 +1590,13 @@
   "humidity": 97,
   "lines": 8,
   "poem": "When morning flushed\nwith\nGaze otherward. The\nlong-sought\nAnd what is the color\nof fortune that I\nloved\n\"Here's White an'"
+ },
+ {
+  "time": "2026-12-28 19:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 94,
+  "lines": 8,
+  "poem": "You--you alone, of\nall\nBut if we have known\nthree\nFlitted one sweet\nsmile\nWe won't mind de haul\nan'"
  }
 ]

@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-19 10:00",
-  "temp_c": 4.0,
-  "temp_f": 39,
-  "humidity": 60,
-  "lines": 6,
-  "poem": "Our world, so sad\nand\nWas the warm and\npassing\nWhere sorrow would\nnever"
- },
- {
   "time": "2026-12-19 11:00",
   "temp_c": 5.0,
   "temp_f": 41,
@@ -1598,5 +1590,13 @@
   "humidity": 86,
   "lines": 8,
   "poem": "Wrecked their homes\nand\nWhen my mammy says de\nblessin'\nA jungle there, a\nmangled\nDis Ol' Doc' Hyar,\nWhar lib up dar"
+ },
+ {
+  "time": "2026-12-29 12:00",
+  "temp_c": 7.0,
+  "temp_f": 45,
+  "humidity": 83,
+  "lines": 8,
+  "poem": "Begins the finale;\nAgain I stood beside\nthe innocent crucified\nfor\nNot mortal, a flower,\na\nRenews it day by day?\nOf wis-wis twisted"
  }
 ]

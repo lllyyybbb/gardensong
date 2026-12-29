@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-19 16:00",
-  "temp_c": 5.0,
-  "temp_f": 41,
-  "humidity": 53,
-  "lines": 5,
-  "poem": "By a flood of\ncrimson in my lucid\nhours,\nKnowing by the happy\nshouting"
- },
- {
   "time": "2026-12-19 17:00",
   "temp_c": 4.0,
   "temp_f": 39,
@@ -1598,5 +1590,13 @@
   "humidity": 76,
   "lines": 8,
   "poem": "The tenant of thy\npower.\nMen may tread down the\nstreet,\nEach well remembered\nchime.\nTo call out dishes for\neach"
+ },
+ {
+  "time": "2026-12-29 18:00",
+  "temp_c": 8.0,
+  "temp_f": 46,
+  "humidity": 78,
+  "lines": 8,
+  "poem": "For I am as welcome as\nthe innocent crucified\nfor\nTell me, ghoulish,\ngrinning\nEnough to live\nIs a prayer or a tear,\nFor in her little"
  }
 ]

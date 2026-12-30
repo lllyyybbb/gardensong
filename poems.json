@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-20 11:00",
-  "temp_c": 2.0,
-  "temp_f": 36,
-  "humidity": 64,
-  "lines": 6,
-  "poem": "With the flaming\ngoal\nAs from the East\nturn,\nOf captive wind that\nmoans"
- },
- {
   "time": "2026-12-20 12:00",
   "temp_c": 4.0,
   "temp_f": 39,
@@ -1598,5 +1590,13 @@
   "humidity": 68,
   "lines": 7,
   "poem": "Years may seep into\nyour\n'Weh down Souf\nDe nothe'n win' is\nblowin'\nA higher freedom ye\nmay"
+ },
+ {
+  "time": "2026-12-30 14:00",
+  "temp_c": 9.0,
+  "temp_f": 48,
+  "humidity": 64,
+  "lines": 6,
+  "poem": "And for our need,\nBut I don't wake the\ntown\nWe do' want stragglers\na-layin'\nEvery fat man is a"
  }
 ]

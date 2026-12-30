@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-20 12:00",
-  "temp_c": 4.0,
-  "temp_f": 39,
-  "humidity": 62,
-  "lines": 6,
-  "poem": "It could not feel.\nDeep down within\nyour\nOn him a civic\ncrown;\nFor the bounty which"
- },
- {
   "time": "2026-12-20 13:00",
   "temp_c": 5.0,
   "temp_f": 41,
@@ -1598,5 +1590,13 @@
   "humidity": 64,
   "lines": 6,
   "poem": "And for our need,\nBut I don't wake the\ntown\nWe do' want stragglers\na-layin'\nEvery fat man is a"
+ },
+ {
+  "time": "2026-12-30 15:00",
+  "temp_c": 9.0,
+  "temp_f": 48,
+  "humidity": 61,
+  "lines": 6,
+  "poem": "Of justice in His hands\nCame the words that\nbrought\nOther children huddled\n'round\nWhile laughter lies"
  }
 ]

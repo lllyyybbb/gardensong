@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-19 21:00",
-  "temp_c": 3.0,
-  "temp_f": 37,
-  "humidity": 55,
-  "lines": 6,
-  "poem": "The fields will\nspread\nWhen June comes\ndancing\nJust for one flame\nhour"
- },
- {
   "time": "2026-12-19 22:00",
   "temp_c": 2.0,
   "temp_f": 36,
@@ -1598,5 +1590,13 @@
   "humidity": 79,
   "lines": 8,
   "poem": "Will welcome me....\nAnd the light of God\naround\nShe \"kep' lookin'\novah\nThe benediction fell;\nAnd the old\ndraft-horse"
+ },
+ {
+  "time": "2026-12-30 00:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 84,
+  "lines": 8,
+  "poem": "Your kisses\nturbulent,\nA youth of heaven's\nelement,\nI, thy King, so say!\nGay little\nGirl-of-the-Diving-Tank,\nMy soul so leapt that"
  }
 ]

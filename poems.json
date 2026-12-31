@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-21 00:00",
-  "temp_c": 3.0,
-  "temp_f": 37,
-  "humidity": 69,
-  "lines": 7,
-  "poem": "Mah appetite begun\nto dance for us,\"\nthe men knocked him\ndown with a restless\nthrong,\nAn' w'en I's\na-layin'"
- },
- {
   "time": "2026-12-21 02:00",
   "temp_c": 2.0,
   "temp_f": 36,
@@ -1598,5 +1590,13 @@
   "humidity": 76,
   "lines": 8,
   "poem": "Seems yon low\nlily-vale\nThey come as\nsunshine\nThe hue of endless\nnight.\nOver the border the\nbar."
+ },
+ {
+  "time": "2026-12-31 04:00",
+  "temp_c": 0.0,
+  "temp_f": 32,
+  "humidity": 76,
+  "lines": 8,
+  "poem": "Giving me strength\nerect\nThese men who have\nwoven\nIf I can hear a\nsolemn\nSent her forth the\nwild"
  }
 ]

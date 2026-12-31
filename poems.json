@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-21 12:00",
-  "temp_c": 8.0,
-  "temp_f": 46,
-  "humidity": 66,
-  "lines": 7,
-  "poem": "Well I know you are\nhere;\nDo not cheer, for lips\nare the Free,\nThese bloodshot eyes\nwere\nMaker-of-Sevens in the"
- },
- {
   "time": "2026-12-21 13:00",
   "temp_c": 10.0,
   "temp_f": 50,
@@ -1598,5 +1590,13 @@
   "humidity": 57,
   "lines": 6,
   "poem": "The Negro bound with\npinions\nAnd never attempt in\nmadness\nAnd thus a girded\nservant,"
+ },
+ {
+  "time": "2026-12-31 17:00",
+  "temp_c": 6.0,
+  "temp_f": 43,
+  "humidity": 57,
+  "lines": 6,
+  "poem": "Blue-mass, laud'num,\nliver\nThey were only\nbrothers\nUpon the shingled\nroof"
  }
 ]

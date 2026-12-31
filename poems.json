@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-20 21:00",
-  "temp_c": 4.0,
-  "temp_f": 39,
-  "humidity": 66,
-  "lines": 7,
-  "poem": "Will gather your\nharvest\nThey'll call me\npoetry\nOh little Christ,\nwhy\nHere the sausage and"
- },
- {
   "time": "2026-12-20 22:00",
   "temp_c": 3.0,
   "temp_f": 37,
@@ -1598,5 +1590,13 @@
   "humidity": 74,
   "lines": 7,
   "poem": "When one gazes night\nby\nWhile sinnahs loud\nfur\nThe torch of gold\nGive darkness to the\nsea"
+ },
+ {
+  "time": "2026-12-31 01:00",
+  "temp_c": 1.0,
+  "temp_f": 34,
+  "humidity": 75,
+  "lines": 8,
+  "poem": "Something in me\ngrieves--\nWith their smiles\nand\nOf children for\ntheir hands and\ncharge\nThat for which"
  }
 ]

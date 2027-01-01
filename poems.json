@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-21 19:00",
-  "temp_c": 7.0,
-  "temp_f": 45,
-  "humidity": 66,
-  "lines": 7,
-  "poem": "There passes across my\nceiling\nSuch a gift that even\nheaven\nTill our world, so\nworn\nLost in death dimmed"
- },
- {
   "time": "2026-12-21 20:00",
   "temp_c": 6.0,
   "temp_f": 43,
@@ -1598,5 +1590,13 @@
   "humidity": 75,
   "lines": 8,
   "poem": "Something in me\ngrieves--\nWith their smiles\nand\nOf children for\ntheir hands and\ncharge\nThat for which"
+ },
+ {
+  "time": "2027-01-01 00:00",
+  "temp_c": 0.0,
+  "temp_f": 32,
+  "humidity": 76,
+  "lines": 8,
+  "poem": "Giving me strength\nerect\nThese men who have\nwoven\nIf I can hear a\nsolemn\nSent her forth the\nwild"
  }
 ]

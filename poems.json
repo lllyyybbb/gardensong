@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-21 16:00",
-  "temp_c": 11.0,
-  "temp_f": 52,
-  "humidity": 58,
-  "lines": 6,
-  "poem": "And furl the banners\nstained\nClose to his race.\nLong hath this mocked me:\naye\nTo call out dishes for"
- },
- {
   "time": "2026-12-21 17:00",
   "temp_c": 10.0,
   "temp_f": 50,
@@ -1598,5 +1590,13 @@
   "humidity": 69,
   "lines": 7,
   "poem": "Mah appetite begun\nto dance for us,\"\nthe men knocked him\ndown with a restless\nthrong,\nAn' w'en I's\na-layin'"
+ },
+ {
+  "time": "2026-12-31 21:00",
+  "temp_c": 2.0,
+  "temp_f": 36,
+  "humidity": 72,
+  "lines": 7,
+  "poem": "Of slavery's\nsorrow-strain;\nThe four-o’clocks\nwould\nWhile to its alien\ngods\nForever broken and"
  }
 ]

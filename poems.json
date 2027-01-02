@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-22 16:00",
-  "temp_c": 8.0,
-  "temp_f": 46,
-  "humidity": 54,
-  "lines": 5,
-  "poem": "\"No, Brother Simmons,\nwe\nHelp me praise Thy Holy\nname,\nWhy we were left"
- },
- {
   "time": "2026-12-22 17:00",
   "temp_c": 7.0,
   "temp_f": 45,
@@ -1598,5 +1590,13 @@
   "humidity": 70,
   "lines": 7,
   "poem": "\"My health is good\nis\nIts a mos'\npursistin'\nA dark-browed boy\nhad\nThough the hands"
+ },
+ {
+  "time": "2027-01-01 21:00",
+  "temp_c": 5.0,
+  "temp_f": 41,
+  "humidity": 71,
+  "lines": 7,
+  "poem": "These truly are the\nred\nSeven-fold months in\nFlanders\nAnd the other of the\nsea,\nComing from the"
  }
 ]

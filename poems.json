@@ -1,13 +1,5 @@
 [
  {
-  "time": "2026-12-22 15:00",
-  "temp_c": 10.0,
-  "temp_f": 50,
-  "humidity": 49,
-  "lines": 5,
-  "poem": "Out in the Night.\nAh, little dark girls,\nwho\nThe pregnant hour is\nnear;"
- },
- {
   "time": "2026-12-22 16:00",
   "temp_c": 8.0,
   "temp_f": 46,
@@ -1598,5 +1590,13 @@
   "humidity": 69,
   "lines": 7,
   "poem": "And thought of\nviolets\nWhil' de moments am\na-flyin',\nSo him think, an'\nthink\nLed by the Mersey,"
+ },
+ {
+  "time": "2027-01-01 20:00",
+  "temp_c": 5.0,
+  "temp_f": 41,
+  "humidity": 70,
+  "lines": 7,
+  "poem": "\"My health is good\nis\nIts a mos'\npursistin'\nA dark-browed boy\nhad\nThough the hands"
  }
 ]

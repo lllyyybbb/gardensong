@@ -59,10 +59,22 @@
 <div class="page">
   <header>
     <div class="mark">gardensong</div>
-    <p class="tagline">A solar-powered temperature and humidity sensor in the garden writes poems from public-domain poetry by Black poets. It wakes with the light and writes throughout the day at the top of the hour; after dark, on its spent battery, it sleeps. Humidity sets the length; temperature sets the width and the wildness.</p>
-    <div id="status" class="status" data-last="2027-01-01 19:00"></div>
+    <p class="tagline">A temperature and humidity sensor writes poems from public-domain poetry by Black poets. It is wintering on the porch, where the air keeps close to the weather outside, and goes back out to the garden when it warms. It writes at the top of the hour, day and night. Humidity sets the length; temperature sets the width and the wildness.</p>
+    <div id="status" class="status" data-last="2027-01-01 20:00"></div>
   </header>
   <article class="card hero">
+<p class="verse">&quot;My health is good
+is
+Its a mos&#x27;
+pursistin&#x27;
+A dark-browed boy
+had
+Though the hands</p>
+<hr class="rule">
+<p class="label">41°F  ·  70% RH  ·  2027-01-01 20:00</p>
+</article>
+  <p class="eyebrow"><span>earlier</span><a href="archive.html">full archive &rarr;</a></p>
+  <article class="card">
 <p class="verse">And thought of
 violets
 Whil&#x27; de moments am
@@ -73,8 +85,7 @@ Led by the Mersey,</p>
 <hr class="rule">
 <p class="label">41°F  ·  69% RH  ·  2027-01-01 19:00</p>
 </article>
-  <p class="eyebrow"><span>earlier</span><a href="archive.html">full archive &rarr;</a></p>
-  <article class="card">
+<article class="card">
 <p class="verse">Cradle of Power! Yet
 all
 How that mother&#x27;s
@@ -2321,16 +2332,7 @@ Why we were left</p>
 <hr class="rule">
 <p class="label">46°F  ·  54% RH  ·  2026-12-22 16:00</p>
 </article>
-<article class="card">
-<p class="verse">Out in the Night.
-Ah, little dark girls,
-who
-The pregnant hour is
-near;</p>
-<hr class="rule">
-<p class="label">50°F  ·  49% RH  ·  2026-12-22 15:00</p>
-</article>
-  <p class="more"><a href="archive.html">read the full archive &mdash; all 2,817 poems &rarr;</a></p>
+  <p class="more"><a href="archive.html">read the full archive &mdash; all 2,818 poems &rarr;</a></p>
   <footer>
     assembled by a markov chain from public-domain poetry &mdash;<br>
     james weldon johnson's the book of american negro poetry (1922)<br>
@@ -2339,24 +2341,66 @@ near;</p>
   </footer>
 </div>
 <script>
+// ---------------------------------------------------------------------------
+// Status line + self-reload (v8). This runs in the visitor's browser.
+// The four values marked SET BY THE PI are filled in by render_site_v8.py from
+// the SEASONAL WORDING block at the top of that script.
+// ---------------------------------------------------------------------------
 (function(){
-  var el=document.getElementById('status');
-  if(!el)return;
+  var el=document.getElementById('status');      // the empty status line in the header
+  if(!el)return;                                  // no status line on the page: do nothing
+  var AWAKE="awake on the porch";                     // SET BY THE PI: words beside the green dot
+  var QUIET="the garden is quiet";                     // SET BY THE PI: words beside the dim dot
+  var QUIET_AFTER=8.0;                // SET BY THE PI: hours without a poem before "quiet"
+  var CHECK_MS=5.0*60*1000;             // SET BY THE PI: minutes between checks, as milliseconds
+  var MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+  // The Pi writes the newest poem's time into the page, e.g. "2027-01-01 19:00".
   var lastRaw=el.getAttribute('data-last')||'';
-  // Is the garden awake right now? 8am-10pm in Baltimore, wherever the reader is.
-  var h=parseInt(new Intl.DateTimeFormat('en-US',{hour:'2-digit',hourCycle:'h23',timeZone:'America/New_York'}).format(new Date()),10);
-  var awake = h>=8 && h<22;
-  el.classList.add(awake?'awake':'asleep');
-  var word = awake ? 'awake in the garden' : 'the garden is sleeping';
-  // Format the most recent poem time (e.g. "2026-08-11 17:00") as "5:00 pm".
-  var sub='';
+  // Pull that apart: m[1]=year m[2]=month m[3]=day m[4]=hour m[5]=minute.
   var m=lastRaw.match(/(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/);
-  if(m){
-    var hh=parseInt(m[4],10), mm=m[5];
-    var ap=hh>=12?'pm':'am', h12=((hh+11)%12)+1;
-    sub='last sang at '+h12+':'+mm+' '+ap;
+
+  // How many hours ago was the newest poem? The poem's time is Baltimore clock
+  // time, so "now" is read as Baltimore clock time too, wherever the reader is.
+  function hoursSince(){
+    var p={};
+    new Intl.DateTimeFormat('en-US',{year:'numeric',month:'numeric',day:'numeric',
+      hour:'numeric',minute:'numeric',hourCycle:'h23',timeZone:'America/New_York'})
+      .formatToParts(new Date()).forEach(function(x){p[x.type]=+x.value;});
+    return (Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute)
+           -Date.UTC(+m[1],m[2]-1,+m[3],+m[4],+m[5]))/36e5;   // 36e5 = milliseconds in an hour
   }
-  el.innerHTML='<span class="dot"></span><span>'+word+'</span>'+(sub?'<span class="last">'+sub+'</span>':'');
+
+  // Write the status line: dot, words, and "last sang at 7:00 pm".
+  function draw(){
+    var awake=!!m && hoursSince()<QUIET_AFTER;
+    el.classList.toggle('awake',awake);           // .awake makes the dot green (see the styles above)
+    el.classList.toggle('asleep',!awake);
+    var sub='';
+    if(m){
+      var hh=+m[4];
+      sub='last sang at '+(((hh+11)%12)+1)+':'+m[5]+' '+(hh>=12?'pm':'am');
+      if(!awake) sub+=', '+MONTHS[m[2]-1]+' '+(+m[3]);      // when quiet, add the date: ", Dec 12"
+    }
+    el.innerHTML='<span class="dot"></span><span>'+(awake?AWAKE:QUIET)+'</span>'
+      +(sub?'<span class="last">'+sub+'</span>':'');
+  }
+
+  // Every few minutes: refresh the status line, then fetch a fresh copy of this
+  // page and look at ITS newest-poem time. Different from ours = a new poem is
+  // up, so reload. Same, or the request failed = leave the screen alone.
+  function check(){
+    draw();
+    fetch(location.pathname+'?t='+Date.now(),{cache:'no-store'})   // ?t=... defeats caching
+      .then(function(r){return r.ok?r.text():'';})
+      .then(function(t){
+        var n=t.match(/data-last="([^"]+)"/);
+        if(n&&n[1]!==lastRaw)location.reload();
+      }).catch(function(){});                     // offline: do nothing, try again next time
+  }
+
+  draw();
+  setInterval(check,CHECK_MS);
 })();
 </script>
 </body>
